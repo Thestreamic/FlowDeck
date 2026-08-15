@@ -1,0 +1,160 @@
+================================================================================
+FlowDeck — User Guide (plain text)
+Version: 1.0.1
+Last updated: 15 August 2026
+================================================================================
+
+WHAT FLOWDECK IS
+----------------
+A privacy-first Windows PC care app. It reads this PC, proposes a safe
+next step, and waits. Nothing risky runs until you approve the preview.
+
+It is NOT antivirus, a VPN, a driver updater, or ChatGPT.
+It never runs CHKDSK /f or /r.
+
+
+STARTING THE APP
+----------------
+Development:
+  Double-click start-flowdeck.bat or run-flowdeck-dev.bat
+  First run may download a small local AI model (~23 MB).
+
+Installed / Store:
+  Launch FlowDeck from Start or the Microsoft Store listing.
+  New installs unlock Pro features for 15 days automatically
+  (no credit card). After day 15 the app continues in Free mode.
+  Paid Pro pricing is not available yet — stay tuned.
+
+
+FREE VS PRO TRIAL
+-----------------
+Free forever (no time limit):
+  Home, Device Summary, Checkup, Storage, History, Ask FlowDeck,
+  What’s running, Startup apps, Safety point / workspaces.
+
+Pro during the 15-day trial:
+  Optimize (Everyday / Gaming / Editing), Live sensors,
+  Safe Cleaner, Disk health (read-only), Studio.
+
+Watch the nav chip: “Pro trial · Nd” while the trial is active.
+
+
+HOME
+----
+1. Landscape: “Here’s how this PC has been cared for” (This season)
+   or “Needs you” recommendations.
+2. Ask FlowDeck panel on the right (vitals line + chat).
+3. Scroll down to Device Summary:
+   - Left: identity and Status (Clear / Watch / Attention)
+   - Right: semicircle gauges — PC score, CPU, memory, Disk I/O,
+     C: used (storage fill), GPU / battery when Windows reports them
+4. Click Attention, the ! badge, or the Attention tag to open a short
+   list of what needs a look. Click again or press Escape to hide.
+   Clickable rows can start a known-good Ask FlowDeck query.
+
+CPU matches Task Manager–style processor utility.
+Disk I/O is how busy the disk is; C: used is how full the drive is.
+
+
+ASK FLOWDECK / COMMAND BAR
+--------------------------
+Home Ask field, or Alt+Space from anywhere.
+
+Examples:
+  why is my laptop slow
+  clean temporary files
+  show me what's taking up space
+  show me running processes
+  show applications using the network
+  create a restore point before this
+  show startup apps
+
+You always get a preview card first. Confirm to run.
+
+
+CHECKUP
+-------
+Tab Checkup → Full Checkup.
+Nine read-only probes: identity, vitals, programs, startup, storage,
+network, Windows Security status, temp files, care history.
+Cancel stops remaining probes.
+Findings are suggestions; a change still needs a preview.
+
+
+STORAGE
+-------
+Browse folders or switch to Largest files.
+Select items → Preview delete → confirm.
+Items go to the Recycle Bin (restorable).
+Back / breadcrumbs return to the parent folder.
+Protected Windows paths are blocked.
+
+
+WHAT’S RUNNING
+--------------
+Live board: machine CPU, memory, GPU 3D (if available), Disk I/O,
+C: used, process list.
+End Task only for user apps, always with preview.
+Protected / system processes cannot be ended from FlowDeck.
+
+
+STARTUP APPS
+------------
+Your user Run list.
+Disable sets Windows StartupApproved and keeps the command so History
+can undo. It does not uninstall the program.
+Apps like OneDrive or Teams may turn themselves back on while open.
+
+
+HISTORY
+-------
+Every confirmed action.
+Open a row to inspect; Rewind when an undo plan exists
+(Recycle Bin, reverse command, Optimize snapshot, or System Restore UI).
+
+
+OPTIMIZE (PRO TRIAL)
+--------------------
+Simple Mode: Safe Everyday, Gaming, Editing and Rendering.
+Sample this PC → Apply recommended → read preview → confirm.
+Stay on the progress overlay until the after sample finishes.
+Undo from History if you dislike the feel.
+FlowDeck does not invent FPS or “boost” scores.
+
+
+SAFE CLEANER (PRO TRIAL)
+------------------------
+Unused temp/cache only (not modified in the last 24 hours).
+Downloads are never included.
+Files go to the Recycle Bin; locked files are skipped with no
+Retry / Skip / Ignore dialog.
+One pass is capped (about 80 files) so Windows can finish —
+run again for the rest.
+Ask FlowDeck “clean temporary files” uses the same rules.
+
+
+DISK HEALTH (PRO TRIAL)
+-----------------------
+SMART-style rows and read-only CHKDSK.
+No format, no /f, no /r.
+Store builds never expose disk repair.
+
+
+SAFETY MODEL (ALWAYS ON)
+------------------------
+Deletes, End Task, startup changes, Optimize, and similar actions:
+  Preview → confirm → then run.
+You cannot turn this off.
+Support: siteidea6@gmail.com
+
+
+GETTING THE STORE BUILD (DEVELOPERS)
+------------------------------------
+Quit FlowDeck (especially from release\win-unpacked).
+  npm run store:msix
+Upload release\FlowDeck x.y.z.appx in Partner Center → Packages.
+Justify runFullTrust for Electron when asked.
+
+
+END OF USER-GUIDE.TXT
+================================================================================

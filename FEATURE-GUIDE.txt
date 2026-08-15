@@ -1,0 +1,146 @@
+================================================================================
+FlowDeck — Feature Guide (plain text)
+Version: 1.0.1
+Last updated: 15 August 2026
+Source of truth for marketing also: docs/index.html
+================================================================================
+
+PRODUCT ONE-LINER
+-----------------
+Privacy-first Windows PC care: Device Summary gauges, checkup, storage,
+Recycle Bin cleanup, Ask FlowDeck. Preview before every change.
+Free forever core + automatic 15-day Pro trial. Pro pricing not listed yet.
+
+
+FREE FOREVER FEATURES
+---------------------
+
+1) Home
+   Care summary (This season), Needs you recommendations, Ask FlowDeck
+   on the landscape. Links to Windows Security / Windows Update —
+   FlowDeck does not fake those scans.
+
+2) Device Summary
+   Enterprise-style live telemetry under the care heading.
+   Metadata (name, CPU, RAM, GPU, OS, disks) + semicircle gauges:
+   PC score, CPU (processor utility), memory, Disk I/O (busy time),
+   drive used (capacity), GPU 3D and battery when present.
+   “This reading” strip: Clear / Watch / Attention for the current sample
+   (not a fake 24-hour uptime bar).
+
+3) Attention status
+   Click ! , Attention · score, or the Attention tag.
+   Short list of what actually needs a look (score reason, high CPU /
+   memory / storage / Disk I/O / battery, recommendations).
+   Optional click-through to Ask FlowDeck queries.
+
+4) Full Checkup
+   Nine read-only probes: identity, vitals, programs, startup, storage,
+   network (established TCP), Windows Security status, temp files,
+   care ledger. Cancelable. Findings still require preview to change.
+
+5) Storage
+   Folder drill-down and largest-files ranking.
+   Preview delete → Recycle Bin. Path back / breadcrumbs.
+   Blocked OS paths cannot be deleted through FlowDeck.
+
+6) What’s running
+   Live telemetry board aligned with Task Manager ideas:
+   machine CPU, memory, GPU 3D, Disk I/O vs C: used, process details.
+   End Task: user apps only + preview.
+
+7) Startup apps
+   User Run list. Disable via StartupApproved (undoable).
+   Does not delete programs.
+
+8) History
+   Confirmed actions with Rewind when an undo plan exists.
+
+9) Ask FlowDeck
+   Alt+Space or Home Ask. Local MiniLM routing to real actions.
+   Thinking states. Will not invent kills or deletes. Not ChatGPT.
+
+10) Safety point & workspaces
+    System Restore checkpoint (may prompt UAC).
+    Named workspace of apps open now.
+
+
+PRO FEATURES (15-DAY TRIAL ON NEW INSTALLS)
+------------------------------------------
+After day 15: Pro locks; Free features stay. No Buy button yet.
+
+11) Safe Everyday Mode
+    Game Mode off / default visuals. Reversible. Before/after sample.
+
+12) Gaming Mode
+    Game Mode on, reduced visual effects. Preview → confirm → undo.
+
+13) Editing and Rendering Mode
+    Game Mode off for stable exports. Same preview/undo contract.
+
+14) Live sensors
+    Temps, clocks, dedicated VRAM when reported.
+    Source labelled (LHM / WMI / vitals). Not a marketing score.
+
+15) Safe Cleaner
+    Unused temp/cache (24-hour Windows Temporary files rule).
+    Downloads excluded. Recycle Bin. Silent skip of locked files
+    (no Retry/Skip/Ignore UI). Batched (~80 files per pass).
+
+16) Disk health
+    SMART-style rows + read-only CHKDSK.
+    No /f, no /r, no format. Store SKU: no disk repair.
+
+17) Studio
+    Intel Quick Sync notes, memory advisor.
+    Render priority never Realtime. Profiles map to Simple Mode.
+
+
+SAFETY & PRIVACY (CROSS-CUTTING)
+-------------------------------
+  - Preview + confirm for risky capabilities (cannot be disabled)
+  - Recycle Bin soft-delete for clean/delete paths
+  - Path-risk block list
+  - Local SQLite history and permissions
+  - Local Ask FlowDeck by default
+  - Not antivirus; no fake FPS boost claims
+
+
+EDITION SUMMARY TABLE
+---------------------
+  Feature              Free     Pro trial (15 days)
+  -------------------  -------  -------------------
+  Home / Device Summary  Yes      Yes
+  Checkup / Storage      Yes      Yes
+  History / Ask          Yes      Yes
+  What’s running         Yes      Yes
+  Optimize presets       No       Yes
+  Safe Cleaner           No       Yes
+  Sensors / Disk health  No       Yes
+  Studio                 No       Yes
+  Buy Pro today          No       No (stay tuned)
+
+
+SCREENSHOT SUGGESTIONS (STORE)
+------------------------------
+  1 Home Device Summary gauges
+  2 Attention panel open
+  3 Full Checkup
+  4 What’s running board
+  5 Storage / largest files
+  6 Action preview card
+  7 Optimize Simple Mode
+  8 Ask FlowDeck / History
+
+
+RELATED FILES
+-------------
+  docs/index.html          Web / SEO feature page
+  USER-GUIDE.txt           How to use
+  ARCHITECTURE.txt         How it is built
+  EULA.md                  Legal
+  release/store-prep/      Partner Center kit after npm run store:prep
+
+
+END OF FEATURE-GUIDE.TXT
+================================================================================
