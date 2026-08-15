@@ -80,7 +80,7 @@ Concierge replies are grounded in live HealthSnapshot + process rows
 
 EDITION / TRIAL
 ---------------
-  Free forever: Home, Checkup, Storage, History, Ask FlowDeck,
+  Free tier: Home, Checkup, Storage, History, Ask FlowDeck,
                 Device Summary, What’s running, Startup, Safety point.
   Pro (15-day trial on new install, then Free again):
                 Optimize Simple Mode, sensors, Safe Cleaner,
