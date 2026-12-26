@@ -50,7 +50,7 @@ No account, ads, analytics, telemetry or crash uploads. History and settings sta
 
 **Is it free?** Yes, during the Founders beta. When Pro launches, the beta end date will be shown in the app and on this website first; Free features keep working.
 
-**Is there support?** Not during the free beta. You can still email suggestions to siteidea6@gmail.com, but replies are not guaranteed.
+**Is there support?** Not during the free beta. You can still email suggestions to feedback@thestreamic.in, but replies are not guaranteed.
 
 **Will it make my PC faster?** It does not promise that. It shows what uses your space and resources, and lets you decide.
 
@@ -60,4 +60,4 @@ No account, ads, analytics, telemetry or crash uploads. History and settings sta
 
 ## Report a security problem
 
-Email siteidea6@gmail.com with the subject "PC Care security". Please do not publish details until a fix is available or 90 days have passed.
+Email feedback@thestreamic.in with the subject "PC Care security". Please do not publish details until a fix is available or 90 days have passed.

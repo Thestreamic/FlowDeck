@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /index-previous-backup.html
+Disallow: /index-light-version.html
+
+Sitemap: https://flowdeck.thestreamic.in/sitemap.xml

@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Help — The Streamic PC Care</title>
-<meta name="description" content="PC Care for Windows PCs: plain-language health status, a daily security check of Windows and your apps against public lists, storage clean-up through the Recycle Bin, and a preview before every change. Free beta." />
+<title>Help and FAQ | The Streamic PC Care</title>
+<meta name="description" content="How to install The Streamic PC Care, what each page does, how changes and undo work, the security check, privacy and common questions." />
 <meta name="keywords" content="PC care, Windows PC health, PC diagnostics, safe maintenance, Windows 10 ESU, end of life software, security check, storage analyzer, privacy" />
-<meta property="og:title" content="The Streamic PC Care — PC Health, Diagnostics &amp; Safe Maintenance for Windows" />
-<meta property="og:description" content="Understand your PC. Change only what you approve. Free beta for Windows 10 and 11." />
-<meta property="og:image" content="https://flowdeck.thestreamic.in/media/pccare-home.jpg" />
-<meta property="og:url" content="https://flowdeck.thestreamic.in/" />
-<meta property="og:type" content="website" />
+<meta property="og:title" content="Help and FAQ | The Streamic PC Care" />
+<meta property="og:description" content="How to install The Streamic PC Care, what each page does, how changes and undo work, the security check, privacy and common questions." />
+<meta property="og:image" content="https://flowdeck.thestreamic.in/media/pccare-og.jpg" />
+<meta property="og:url" content="https://flowdeck.thestreamic.in/help.html" />
+<meta property="og:type" content="article" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="canonical" href="https://flowdeck.thestreamic.in/help.html" />
 <link rel="icon" href="media/pccare-icon-150.png" />
@@ -330,7 +330,18 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
 .doc code{font-size:.9em}
 .doc a{color:var(--cyan)}
 .note{font-size:13px;color:var(--dim)}
+.faq{max-width:860px;margin:0 auto}
+.faq details{border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:16px 20px;margin-bottom:12px;background:rgba(255,255,255,.03)}
+.faq summary{cursor:pointer;font-weight:650;font-size:17px}
+.faq details p{margin:10px 0 0;color:var(--muted);line-height:1.65}
+a.card{text-decoration:none;color:inherit;display:block}
+a.card:hover{border-color:rgba(61,224,255,.45)}
+.doc ol,.doc ul{padding-left:22px}
+.doc em{color:var(--dim);font-style:normal}
 </style>
+
+<meta name="theme-color" content="#0B1033" />
+<link rel="preload" href="media/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
 <div class="bgfx"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
@@ -345,6 +356,7 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
     <a href="index.html#security">Security check</a>
     <a href="index.html#safety">Safety</a>
     <a href="index.html#editions">Editions</a>
+    <a href="guides.html">Guides</a>
     <a href="help.html">Help</a>
   </div>
   <a class="nav-cta" href="https://github.com/Thestreamic/FlowDeck/releases/download/2.0.0-beta.1/The-Streamic-PC-Care-2.0.0-beta.1-win.zip">Download beta</a>
@@ -356,6 +368,7 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
     <a href="index.html#security">Security check</a>
     <a href="index.html#safety">Safety</a>
     <a href="index.html#editions">Editions</a>
+    <a href="guides.html">Guides</a>
     <a href="help.html">Help</a>
     <a href="pccare-eula.html">Licence</a>
     <a href="flowdeck-privacy-policy.html">Privacy Policy</a>
@@ -365,7 +378,7 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
 <main class="doc"><h1>Help: The Streamic PC Care</h1>
 <p>Version 2.0.0-beta.1 (Founders beta) · Updated 26 December 2026. PC Care was previously called FlowDeck.</p>
 <h2>Install and start</h2>
-<p>1. Download <code>The-Streamic-PC-Care-2.0.0-beta.1-win.zip</code> from this website. 2. Right-click the zip, choose <strong>Extract All</strong>, and open the new folder. 3. Double-click <strong>The Streamic PC Care.exe</strong>. If Windows shows "Windows protected your PC", choose <strong>More info</strong>, then <strong>Run anyway</strong> (the beta is not code-signed yet). 4. Read and accept the Licence Agreement on the welcome screen.</p>
+<ol><li>Download <code>The-Streamic-PC-Care-2.0.0-beta.1-win.zip</code> from this website.</li><li>Right-click the zip, choose <strong>Extract All</strong>, and open the new folder.</li><li>Double-click <strong>The Streamic PC Care.exe</strong>. If Windows shows "Windows protected your PC", choose <strong>More info</strong>, then <strong>Run anyway</strong> (the beta is not code-signed yet).</li><li>Read and accept the Licence Agreement on the welcome screen.</li></ol>
 <p>PC Care runs as a normal user and does not need administrator rights. It can sit alongside FlowDeck 1.0.1; on first start it copies your FlowDeck history and workspaces.</p>
 <h2>The five pages</h2>
 <ul><li><strong>Home</strong>: one sentence on how your PC is doing, summary tiles, up to three suggestions and live readings. "Not now" hides a suggestion.</li><li><strong>Check</strong>: the security and updates check, and live health readings. Read-only.</li><li><strong>Space</strong>: folders ranked by size, and <strong>Find temporary files</strong>. Tick items, then <strong>Preview: move to Recycle Bin</strong>.</li><li><strong>Protect</strong>: make a System Restore point, save or reopen a workspace, see History with undo, and <strong>Clear history</strong>.</li><li><strong>Ask</strong>: type what you want in your own words. Ask arrives in the next update; this beta tells you when it is not available.</li></ul>
@@ -383,12 +396,12 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
 <p>No account, ads, analytics, telemetry or crash uploads. History and settings stay in <code>%APPDATA%\The Streamic PC Care</code> on your PC. The only internet connections are the daily security lists (which you can switch off) and links you click. Full details: Privacy Policy.</p>
 <h2>Common questions</h2>
 <p><strong>Is it free?</strong> Yes, during the Founders beta. When Pro launches, the beta end date will be shown in the app and on this website first; Free features keep working.</p>
-<p><strong>Is there support?</strong> Not during the free beta. You can still email suggestions to siteidea6@gmail.com, but replies are not guaranteed.</p>
+<p><strong>Is there support?</strong> Not during the free beta. You can still email suggestions to feedback@thestreamic.in, but replies are not guaranteed.</p>
 <p><strong>Will it make my PC faster?</strong> It does not promise that. It shows what uses your space and resources, and lets you decide.</p>
 <p><strong>Where did Optimize, sensors, Safe Cleaner and disk health go?</strong> They were in FlowDeck 1.0.1 and are not in this beta yet. FlowDeck 1.0.1 remains available from the website footer.</p>
 <p><strong>How do I remove PC Care?</strong> Delete the folder you extracted. To remove its data too, delete <code>%APPDATA%\The Streamic PC Care</code>.</p>
 <h2>Report a security problem</h2>
-<p>Email siteidea6@gmail.com with the subject "PC Care security". Please do not publish details until a fix is available or 90 days have passed.</p></main>
+<p>Email feedback@thestreamic.in with the subject "PC Care security". Please do not publish details until a fix is available or 90 days have passed.</p></main>
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
@@ -401,6 +414,8 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
         <h4>PC Care</h4>
         <a href="index.html#overview">Features</a>
         <a href="help.html">Help &amp; FAQ</a>
+        <a href="guides.html">Guides</a>
+        <a href="press.html">Press kit</a>
         <a href="https://github.com/Thestreamic/FlowDeck/releases/download/2.0.0-beta.1/The-Streamic-PC-Care-2.0.0-beta.1-win.zip">Download beta</a>
         <a href="https://github.com/Thestreamic/FlowDeck/releases/download/1.0.1/FlowDeck.Setup.1.0.1.exe">Previous version: FlowDeck 1.0.1</a>
       </div>
@@ -412,7 +427,7 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
       </div>
       <div class="footer-col">
         <h4>Dublin, Ireland</h4>
-        <a class="mail" href="mailto:siteidea6@gmail.com">siteidea6@gmail.com</a>
+        <a class="mail" href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a>
         <span>Adamstown, Lucan</span>
         <span>Dublin, Ireland</span>
         <a href="https://www.thestreamic.in/" target="_blank" rel="noopener noreferrer">thestreamic.in</a>

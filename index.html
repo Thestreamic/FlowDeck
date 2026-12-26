@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>The Streamic PC Care — PC Health, Diagnostics &amp; Safe Maintenance for Windows</title>
-<meta name="description" content="PC Care for Windows PCs: plain-language health status, a daily security check of Windows and your apps against public lists, storage clean-up through the Recycle Bin, and a preview before every change. Free beta." />
+<title>PC Care for Windows PCs: Health, Security Check &amp; Safe Clean-up</title>
+<meta name="description" content="Free Windows PC health app: plain-language status, a daily check of your apps for exploited security holes, and a preview before every change." />
 <meta name="keywords" content="PC care, Windows PC health, PC diagnostics, safe maintenance, Windows 10 ESU, end of life software, security check, storage analyzer, privacy" />
-<meta property="og:title" content="The Streamic PC Care — PC Health, Diagnostics &amp; Safe Maintenance for Windows" />
+<meta property="og:title" content="PC Care for Windows PCs: Health, Security Check &amp; Safe Clean-up" />
 <meta property="og:description" content="Understand your PC. Change only what you approve. Free beta for Windows 10 and 11." />
-<meta property="og:image" content="https://flowdeck.thestreamic.in/media/pccare-home.jpg" />
+<meta property="og:image" content="https://flowdeck.thestreamic.in/media/pccare-og.jpg" />
 <meta property="og:url" content="https://flowdeck.thestreamic.in/" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary_large_image" />
@@ -330,7 +330,18 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
 .doc code{font-size:.9em}
 .doc a{color:var(--cyan)}
 .note{font-size:13px;color:var(--dim)}
+.faq{max-width:860px;margin:0 auto}
+.faq details{border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:16px 20px;margin-bottom:12px;background:rgba(255,255,255,.03)}
+.faq summary{cursor:pointer;font-weight:650;font-size:17px}
+.faq details p{margin:10px 0 0;color:var(--muted);line-height:1.65}
+a.card{text-decoration:none;color:inherit;display:block}
+a.card:hover{border-color:rgba(61,224,255,.45)}
+.doc ol,.doc ul{padding-left:22px}
+.doc em{color:var(--dim);font-style:normal}
 </style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "The Streamic PC Care", "alternateName": ["PC Care", "FlowDeck"], "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "2.0.0-beta.1", "downloadUrl": "https://github.com/Thestreamic/FlowDeck/releases/download/2.0.0-beta.1/The-Streamic-PC-Care-2.0.0-beta.1-win.zip", "description": "Windows PC Health, Diagnostics & Safe Maintenance: plain-language status, a daily security check against public lists, and a preview before every change.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@type": "Organization", "name": "The Streamic", "url": "https://www.thestreamic.in"}, "url": "https://flowdeck.thestreamic.in/", "image": "https://flowdeck.thestreamic.in/media/pccare-og.jpg"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is The Streamic PC Care free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is free during the Founders beta. When Pro launches, the beta end date will be shown in the app and on this website first, and Free features keep working."}}, {"@type": "Question", "name": "Does PC Care make my PC faster?", "acceptedAnswer": {"@type": "Answer", "text": "It does not promise that. It shows what uses your space and resources, explains it in plain words, and lets you decide what to change."}}, {"@type": "Question", "name": "Is PC Care antivirus?", "acceptedAnswer": {"@type": "Answer", "text": "No. Keep Windows Security turned on. PC Care checks your apps against public lists of actively exploited security holes and end-of-life dates, and tells you what to update."}}, {"@type": "Question", "name": "Does PC Care send my data anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your files, app list and history stay on your PC. The only downloads are two public security lists once a day, which you can switch off."}}, {"@type": "Question", "name": "Can PC Care delete my important files?", "acceptedAnswer": {"@type": "Answer", "text": "It never deletes permanently. Removed files go to the Windows Recycle Bin, and Windows, program, app-data and OneDrive folders are refused even if selected."}}, {"@type": "Question", "name": "Does it work on Windows 10?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, on 64-bit Windows 10 and 11. On Windows 10 it also tells you about Extended Security Updates, which continue to 12 October 2027 only on enrolled PCs."}}]}]</script>
+<meta name="theme-color" content="#0B1033" />
+<link rel="preload" href="media/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
 <div class="bgfx"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
@@ -345,6 +356,7 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
     <a href="index.html#security">Security check</a>
     <a href="index.html#safety">Safety</a>
     <a href="index.html#editions">Editions</a>
+    <a href="guides.html">Guides</a>
     <a href="help.html">Help</a>
   </div>
   <a class="nav-cta" href="https://github.com/Thestreamic/FlowDeck/releases/download/2.0.0-beta.1/The-Streamic-PC-Care-2.0.0-beta.1-win.zip">Download beta</a>
@@ -356,6 +368,7 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
     <a href="index.html#security">Security check</a>
     <a href="index.html#safety">Safety</a>
     <a href="index.html#editions">Editions</a>
+    <a href="guides.html">Guides</a>
     <a href="help.html">Help</a>
     <a href="pccare-eula.html">Licence</a>
     <a href="flowdeck-privacy-policy.html">Privacy Policy</a>
@@ -397,6 +410,21 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
   </div>
 </div>
 
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div class="wrap">
+    <div class="sectionHead rv">
+      <p class="eyebrow">How it works</p>
+      <h2>Three steps. You decide every one.</h2>
+    </div>
+    <div class="grid3 rv">
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></div><h4>1. Read</h4><p>PC Care reads your PC on the PC itself: drives, memory, startup, Windows version and installed apps. Nothing is uploaded.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 4.5 6v6c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6Z"/><path d="m9 12 2 2 4-4"/></svg></div><h4>2. Explain</h4><p>It tells you in one sentence how things are, and lists what is worth a look, with the public source for every security note.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg></div><h4>3. You approve</h4><p>Any change is a preview first. You tick, it runs once, and History keeps a way back.</p></div>
+    </div>
+  </div>
+</section>
 <!-- FEATURES -->
 <section id="overview">
   <div class="wrap">
@@ -523,6 +551,54 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
 </section>
 </div>
 
+
+<!-- GUIDES -->
+<section id="guides">
+  <div class="wrap">
+    <div class="sectionHead rv">
+      <p class="eyebrow">Free guides</p>
+      <h2>Straight answers for everyday PC questions.</h2>
+    </div>
+    <div class="grid3 rv">
+      <a class="card" href="windows-10-end-of-support.html"><h4>Windows 10 after end of support</h4><p>Is your PC still getting security updates, and what to do before 12 October 2027.</p></a>
+      <a class="card" href="check-apps-for-exploited-vulnerabilities.html"><h4>Are attackers targeting your apps?</h4><p>How to check your Windows apps against CISA's list of actively exploited security holes.</p></a>
+      <a class="card" href="free-up-space-windows-safely.html"><h4>Free up space safely</h4><p>What to remove, what to leave alone, and why the Recycle Bin matters.</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<div class="panel">
+<section id="faq">
+  <div class="wrap">
+    <div class="sectionHead rv">
+      <p class="eyebrow">Questions</p>
+      <h2>Before you download.</h2>
+    </div>
+    <div class="faq rv">
+      <details><summary>Is The Streamic PC Care free?</summary><p>Yes. It is free during the Founders beta. When Pro launches, the beta end date will be shown in the app and on this website first, and Free features keep working.</p></details>
+      <details><summary>Does PC Care make my PC faster?</summary><p>It does not promise that. It shows what uses your space and resources, explains it in plain words, and lets you decide what to change.</p></details>
+      <details><summary>Is PC Care antivirus?</summary><p>No. Keep Windows Security turned on. PC Care checks your apps against public lists of actively exploited security holes and end-of-life dates, and tells you what to update.</p></details>
+      <details><summary>Does PC Care send my data anywhere?</summary><p>No. Your files, app list and history stay on your PC. The only downloads are two public security lists once a day, which you can switch off.</p></details>
+      <details><summary>Can PC Care delete my important files?</summary><p>It never deletes permanently. Removed files go to the Windows Recycle Bin, and Windows, program, app-data and OneDrive folders are refused even if selected.</p></details>
+      <details><summary>Does it work on Windows 10?</summary><p>Yes, on 64-bit Windows 10 and 11. On Windows 10 it also tells you about Extended Security Updates, which continue to 12 October 2027 only on enrolled PCs.</p></details>
+
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- FOUNDERS -->
+<section id="founders">
+  <div class="wrap">
+    <div class="sectionHead rv">
+      <p class="eyebrow">Founders beta</p>
+      <h2>Help shape PC Care.</h2>
+      <p>Beta users who send feedback get the founders' price when Pro launches. Send us your thoughts through our contact page; we use your details only to reply and to tell you about the launch, and you can ask us to delete them at any time.</p>
+      <div class="cta"><a class="btn btn-ghost" href="https://www.thestreamic.in/contact.html" target="_blank" rel="noopener noreferrer">Join the founders list</a></div>
+    </div>
+  </div>
+</section>
 <!-- CLOSING -->
 <div class="closing">
   <div class="wrap">
@@ -550,6 +626,8 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
         <h4>PC Care</h4>
         <a href="index.html#overview">Features</a>
         <a href="help.html">Help &amp; FAQ</a>
+        <a href="guides.html">Guides</a>
+        <a href="press.html">Press kit</a>
         <a href="https://github.com/Thestreamic/FlowDeck/releases/download/2.0.0-beta.1/The-Streamic-PC-Care-2.0.0-beta.1-win.zip">Download beta</a>
         <a href="https://github.com/Thestreamic/FlowDeck/releases/download/1.0.1/FlowDeck.Setup.1.0.1.exe">Previous version: FlowDeck 1.0.1</a>
       </div>
@@ -561,7 +639,7 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
       </div>
       <div class="footer-col">
         <h4>Dublin, Ireland</h4>
-        <a class="mail" href="mailto:siteidea6@gmail.com">siteidea6@gmail.com</a>
+        <a class="mail" href="mailto:feedback@thestreamic.in">feedback@thestreamic.in</a>
         <span>Adamstown, Lucan</span>
         <span>Dublin, Ireland</span>
         <a href="https://www.thestreamic.in/" target="_blank" rel="noopener noreferrer">thestreamic.in</a>
