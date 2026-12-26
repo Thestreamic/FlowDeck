@@ -54,7 +54,7 @@ No account, ads, analytics, telemetry or crash uploads. History and settings sta
 
 **Will it make my PC faster?** It does not promise that. It shows what uses your space and resources, and lets you decide.
 
-**Where did Optimize, sensors, Safe Cleaner and disk health go?** They were in FlowDeck 1.0.1 and are not in this beta yet. FlowDeck 1.0.1 remains available from the website footer.
+**Where did Optimize, sensors, Safe Cleaner and disk health go?** They were in FlowDeck 1.0.1 and are not in this beta yet.
 
 **How do I remove PC Care?** Delete the folder you extracted. To remove its data too, delete `%APPDATA%\The Streamic PC Care`.
 
