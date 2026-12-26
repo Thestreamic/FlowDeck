@@ -3,20 +3,17 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>FlowDeck — PC Optimization &amp; Performance Booster for Windows 11</title>
-<meta name="description" content="FlowDeck is a privacy-first PC optimizer and performance booster for Windows 11. Optimize presets, safe cleaner, storage analyzer, startup apps, live sensors and disk health — with a preview before every single change. Core features free right now, plus a 15-day Pro trial." />
-<meta name="keywords" content="Windows 11 optimizer, PC cleaner, performance booster, storage analyzer, system checkup, startup apps, privacy PC care, disk cleanup" />
-<meta property="og:title" content="FlowDeck — PC Optimization &amp; Performance Booster for Windows 11" />
-<meta property="og:description" content="Privacy-first PC optimizer for Windows 11. Optimize presets, safe cleaner, storage analyzer and live sensors — with a preview before every change." />
-<meta property="og:image" content="https://flowdeck.thestreamic.in/media/promo-wide.png" />
+<title>The Streamic PC Care — PC Health, Diagnostics &amp; Safe Maintenance for Windows</title>
+<meta name="description" content="PC Care for Windows PCs: plain-language health status, a daily security check of Windows and your apps against public lists, storage clean-up through the Recycle Bin, and a preview before every change. Free beta." />
+<meta name="keywords" content="PC care, Windows PC health, PC diagnostics, safe maintenance, Windows 10 ESU, end of life software, security check, storage analyzer, privacy" />
+<meta property="og:title" content="The Streamic PC Care — PC Health, Diagnostics &amp; Safe Maintenance for Windows" />
+<meta property="og:description" content="Understand your PC. Change only what you approve. Free beta for Windows 10 and 11." />
+<meta property="og:image" content="https://flowdeck.thestreamic.in/media/pccare-home.jpg" />
 <meta property="og:url" content="https://flowdeck.thestreamic.in/" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="canonical" href="https://flowdeck.thestreamic.in/" />
-<link rel="icon" href="media/app-icon-150.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="media/pccare-icon-150.png" />
 <style>
 :root{
   /* Obsidian-violet stage — shared house palette with Vistora */
@@ -321,34 +318,48 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
   .heroShot .frame{animation:none;transform:rotateX(0)}
 }
 </style>
+<style>
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url("media/fonts/inter-latin-wght.woff2") format("woff2")}
+.doc{max-width:860px;margin:0 auto;padding:120px 24px 80px;line-height:1.7;font-size:16px}
+.doc h1{font-family:var(--display);font-size:clamp(30px,4vw,44px);line-height:1.15;margin:0 0 8px}
+.doc h2{font-family:var(--display);font-size:22px;margin:36px 0 10px}
+.doc h3{font-size:18px;margin:26px 0 8px}
+.doc table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+.doc th,.doc td{border:1px solid rgba(255,255,255,.14);padding:8px 10px;text-align:left;vertical-align:top}
+.doc blockquote{margin:16px 0;padding:12px 16px;border-left:3px solid var(--cyan);background:rgba(255,255,255,.04);border-radius:8px}
+.doc code{font-size:.9em}
+.doc a{color:var(--cyan)}
+.note{font-size:13px;color:var(--dim)}
+</style>
 </head>
 <body>
 <div class="bgfx"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
 
 <nav class="site-nav" aria-label="Primary">
-  <a href="#top" class="brand" id="top">
-    <img class="brand-mark" src="media/app-icon-150.png" width="34" height="34" alt="">
-    <span class="brand-word">FlowDeck</span>
+  <a href="index.html#top" class="brand" id="top">
+    <img class="brand-mark" src="media/pccare-icon-150.png" width="34" height="34" alt="">
+    <span class="brand-word">PC Care</span>
   </a>
   <div class="nav-links">
-    <a href="#top" class="is-active">Home</a>
-    <a href="#overview">Features</a>
-    <a href="#pro">Pro tools</a>
-    <a href="#editions">Editions</a>
-    <a href="https://www.thestreamic.in/contact.html" target="_blank" rel="noopener noreferrer">Contact</a>
+    <a href="index.html#overview">Features</a>
+    <a href="index.html#security">Security check</a>
+    <a href="index.html#safety">Safety</a>
+    <a href="index.html#editions">Editions</a>
+    <a href="help.html">Help</a>
   </div>
-  <a class="nav-cta" href="https://github.com/Thestreamic/FlowDeck/releases/download/1.0.1/FlowDeck.Setup.1.0.1.exe">Download</a>
+  <a class="nav-cta" href="https://github.com/Thestreamic/FlowDeck/releases/download/2.0.0-beta.1/The-Streamic-PC-Care-2.0.0-beta.1-win.zip">Download beta</a>
   <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navMob">
     <span></span><span></span><span></span>
   </button>
   <div class="nav-mob" id="navMob">
-    <a href="#top">Home</a>
-    <a href="#overview">Features</a>
-    <a href="#pro">Pro tools</a>
-    <a href="#editions">Editions</a>
-    <a href="https://www.thestreamic.in/contact.html" target="_blank" rel="noopener noreferrer">Contact</a>
-    <a href="https://flowdeck.thestreamic.in/flowdeck-privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
-    <a class="nav-mob-cta" href="https://github.com/Thestreamic/FlowDeck/releases/download/1.0.1/FlowDeck.Setup.1.0.1.exe">Download for Windows</a>
+    <a href="index.html#overview">Features</a>
+    <a href="index.html#security">Security check</a>
+    <a href="index.html#safety">Safety</a>
+    <a href="index.html#editions">Editions</a>
+    <a href="help.html">Help</a>
+    <a href="pccare-eula.html">Licence</a>
+    <a href="flowdeck-privacy-policy.html">Privacy Policy</a>
+    <a class="nav-mob-cta" href="https://github.com/Thestreamic/FlowDeck/releases/download/2.0.0-beta.1/The-Streamic-PC-Care-2.0.0-beta.1-win.zip">Download for Windows</a>
   </div>
 </nav>
 
@@ -356,21 +367,20 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
 <header class="hero">
   <div class="wrap heroGrid">
     <div class="heroCopy">
-    <div class="badge"><span class="dot"></span>v1.0.1 &nbsp;·&nbsp; Core free &nbsp;·&nbsp; 15-day Pro trial</div>
-    <h1>PC Optimization &amp; Performance Booster for Windows</h1>
-    <h2 class="heroHook">See every change before it happens.</h2>
-    <p class="sub">FlowDeck is privacy-first PC care for Windows. It reads your machine in real time, tells you plainly what needs attention, and shows you an exact preview of every action — before a single file moves.</p>
-    <div class="cta">
-      <a class="btn btn-primary" href="https://github.com/Thestreamic/FlowDeck/releases/download/1.0.1/FlowDeck.Setup.1.0.1.exe">
-        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1v9m0 0L4.5 6.5M8 10l3.5-3.5M2 12v1.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Download for Windows
-      </a>
-      <a class="btn btn-ghost" href="#overview">Explore features</a>
-    </div>
-    <p class="finePrint">64-bit Windows 10/11 · On-device AI<br>No account · No ads · No telemetry</p>
+      <div class="badge"><span class="dot"></span>2.0.0-beta.1 &nbsp;·&nbsp; Founders beta &nbsp;·&nbsp; Free</div>
+      <h1>PC Care for Windows PCs</h1>
+      <h2 class="heroHook">Understand your PC. Change only what you approve.</h2>
+      <p class="sub">The Streamic PC Care tells you in plain words how your PC is doing, checks Windows and your apps against public security lists every day, and shows you an exact preview before anything changes.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://github.com/Thestreamic/FlowDeck/releases/download/2.0.0-beta.1/The-Streamic-PC-Care-2.0.0-beta.1-win.zip"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1v9m0 0L4.5 6.5M8 10l3.5-3.5M2 12v1.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download the free beta
+        </a>
+        <a class="btn btn-ghost" href="#overview">See what it does</a>
+      </div>
+      <p class="finePrint">64-bit Windows 10/11 · Portable, unzip and run<br>No account · No ads · No telemetry</p>
     </div>
     <div class="heroArt">
-      <div class="frame"><img src="media/FLOWDECK%20MAIN.png" alt="FlowDeck Home showing care summary, Ask FlowDeck, and live Device Summary gauges" /></div>
+      <div class="frame"><img src="media/pccare-home.jpg" alt="PC Care Home: a plain status sentence, summary tiles and up to three suggestions (sample data)" /></div>
     </div>
   </div>
 </header>
@@ -379,120 +389,91 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
 <div class="stats">
   <div class="wrap">
     <div class="statGrid rv">
-      <div class="stat c1"><b>7</b><span>Live gauges — PC score, CPU, memory, Disk&nbsp;I/O, drive, GPU, battery</span></div>
-      <div class="stat c2"><b>9</b><span>Read-only probes in a single Full Checkup pass</span></div>
-      <div class="stat c3"><b>0</b><span>Changes without your explicit, per-action confirmation</span></div>
-      <div class="stat c4"><b>15</b><span>Days of full Pro features on every new install</span></div>
+      <div class="stat c1"><b>1</b><span>Plain sentence telling you how your PC is doing</span></div>
+      <div class="stat c2"><b>2</b><span>Public security lists checked once a day: CISA and endoflife.date</span></div>
+      <div class="stat c3"><b>0</b><span>Changes without your approval on a preview</span></div>
+      <div class="stat c4"><b>0</b><span>App lists, files or history sent anywhere</span></div>
     </div>
   </div>
 </div>
 
-<!-- EVERYDAY CARE -->
+<!-- FEATURES -->
 <section id="overview">
   <div class="wrap">
     <div class="sectionHead rv">
-      <p class="eyebrow">Everyday care · Free right now</p>
+      <p class="eyebrow">Windows PC Health, Diagnostics &amp; Safe Maintenance</p>
       <h2>Your PC, explained in plain language.</h2>
-      <p>No mystery scores. No invented problems. FlowDeck shows real telemetry from your machine and tells you what it actually means.</p>
+      <p>No mystery scores and no speed promises. PC Care reads your PC, says what matters, and leaves every decision to you.</p>
     </div>
 
-    <div class="feature rv" id="care">
-      <div class="txt">
-        <h3>Device Summary reads the machine, not a marketing score.</h3>
-        <p>Enterprise-style live telemetry sits right under your care summary: processor utility, memory, Disk&nbsp;I/O busy time, drive capacity, GPU&nbsp;3D and battery when present — each on its own semicircle gauge, sampled live and labelled with where the number comes from.</p>
-        <div class="tags">
-          <span class="tag free">Free today</span><span class="tag">Live sampling</span>
-          <span class="tag">Task Manager aligned</span><span class="tag">Clear · Watch · Attention</span>
+      <div class="feature rv">
+        <div class="txt">
+          <h3>Home starts with an answer, not a dashboard.</h3>
+          <p>One sentence tells you whether your PC is fine or what needs a look. Below it: a few clear numbers, up to three suggestions with one button each, and live readings for processor, memory, drive and battery.</p>
+          <div class="tags"><span class="tag free">Free in beta</span><span class="tag">Plain status</span><span class="tag">Live readings</span><span class="tag">No PC score</span></div>
         </div>
+        <div class="shot"><img src="media/pccare-home.jpg" alt="PC Care Home screen (sample data)" loading="lazy" /></div>
       </div>
-      <div class="shot"><img src="media/FLOWDECK%20MAIN.png" alt="Device Summary with semicircle gauges for PC score, CPU, memory, Disk I/O, drive used and GPU 3D" loading="lazy" /></div>
-    </div>
 
-    <div class="feature flip rv">
-      <div class="txt">
-        <h3>Storage you can walk through, folder by folder.</h3>
-        <p>Drill into any folder, rank the largest files, and see exactly what is eating your drive. Deletions preview first and land in the Recycle&nbsp;Bin — never a hard delete — and protected operating-system paths simply cannot be removed through FlowDeck.</p>
-        <div class="tags">
-          <span class="tag free">Free today</span><span class="tag">Largest-files ranking</span>
-          <span class="tag">Recycle Bin soft-delete</span><span class="tag">OS paths blocked</span>
+      <div class="feature flip rv">
+        <div class="txt">
+          <h3>Space you can walk through, safely.</h3>
+          <p>Drill into your folders to see what fills the drive, and find old temporary files. Everything you remove goes to the Recycle Bin, and Windows, program, app-data and OneDrive folders are refused outright.</p>
+          <div class="tags"><span class="tag free">Free in beta</span><span class="tag">Recycle Bin only</span><span class="tag">Protected folders</span><span class="tag">Full list first</span></div>
         </div>
+        <div class="shot"><img src="media/pccare-preview.jpg" alt="Preview of moving temporary files to the Recycle Bin (sample data)" loading="lazy" /></div>
       </div>
-      <div class="shot"><img src="media/Storage%20Monitoring%20and%20management.png" alt="FlowDeck Storage view with folder drill-down and largest files ranked by size" loading="lazy" /></div>
-    </div>
 
-    <div class="feature rv">
-      <div class="txt">
-        <h3>A safety point before anything meaningful changes.</h3>
-        <p>Create a System Restore checkpoint straight from FlowDeck, or save a named workspace of everything you have open right now so you can bring the whole session back later. Confirmed actions land in History with Rewind available wherever an undo plan exists.</p>
-        <div class="tags">
-          <span class="tag free">Free today</span><span class="tag">System Restore</span>
-          <span class="tag">Named workspaces</span><span class="tag">History &amp; Rewind</span>
+      <div class="feature rv">
+        <div class="txt">
+          <h3>Protect: safety points, workspaces and undo.</h3>
+          <p>Make a System Restore point and see its real date (it covers Windows settings, not personal files). Save the set of apps you have open and reopen them later. Every change is in History with undo where possible.</p>
+          <div class="tags"><span class="tag free">Free in beta</span><span class="tag">System Restore</span><span class="tag">Workspaces</span><span class="tag">History &amp; undo</span></div>
         </div>
+        
       </div>
-      <div class="shot"><img src="media/SYSTEM%20RESTORE%20POINT.png" alt="FlowDeck creating a System Restore safety point before changes" loading="lazy" /></div>
-    </div>
+
+      <div class="feature flip rv">
+        <div class="txt">
+          <h3>Ask, in your own words.</h3>
+          <p>Type “why is my PC slow?” or “free up space”. Ask runs offline on your PC and turns requests into previews. It ships in the next update; this beta shows the rest of PC Care without it.</p>
+          <div class="tags"><span class="tag pro">Coming soon</span><span class="tag">On-device</span><span class="tag">Offline</span></div>
+        </div>
+        
+      </div>
   </div>
 </section>
 
-<!-- PRO -->
+<!-- SECURITY -->
 <div class="panel">
-  <section id="pro">
-    <div class="wrap">
-      <div class="sectionHead rv">
-        <p class="eyebrow">Pro tools · 15-day trial on new installs</p>
-        <h2>Deeper instruments, same safety contract.</h2>
-        <p>Every new install unlocks the full Pro toolkit for 15 days — no card, no sign-up. When the trial ends, Pro simply switches off and your Free features keep working.</p>
-      </div>
-
-      <div class="feature rv">
-        <div class="txt">
-          <h3>Optimize presets that are honest about the trade-off.</h3>
-          <p>Safe Everyday, Gaming, and Editing &amp; Rendering modes each adjust Windows Game Mode and visual effects for the work in front of you. Every preset previews the exact change, confirms before applying, and stays fully reversible.</p>
-          <div class="tags">
-            <span class="tag pro">Pro</span><span class="tag">Safe Everyday</span>
-            <span class="tag">Gaming Mode</span><span class="tag">Editing &amp; Rendering</span><span class="tag">Reversible</span>
-          </div>
-        </div>
-        <div class="shot"><img src="media/OPTIMIZE%20TAB.png" alt="FlowDeck Optimize tab showing Safe Everyday, Gaming and Editing performance presets" loading="lazy" /></div>
-      </div>
-
-      <div class="feature flip rv">
-        <div class="txt">
-          <h3>Live sensors, with the source always labelled.</h3>
-          <p>Temperatures, clock speeds and dedicated VRAM as your hardware actually reports them — each reading tagged with where it came from (LibreHardwareMonitor, WMI, or vitals). Nothing is smoothed into a made-up health number.</p>
-          <div class="tags">
-            <span class="tag pro">Pro</span><span class="tag">Temps &amp; clocks</span>
-            <span class="tag">Dedicated VRAM</span><span class="tag">Source labelled</span>
-          </div>
-        </div>
-        <div class="shot"><img src="media/Live%20Sensors.png" alt="FlowDeck Live Sensors showing temperatures, clock speeds and VRAM with labelled sources" loading="lazy" /></div>
-      </div>
-
-      <div class="feature rv">
-        <div class="txt">
-          <h3>Safe Cleaner earns the word “safe”.</h3>
-          <p>Only genuinely unused temp and cache files, following the 24-hour Windows Temporary files rule. Your Downloads folder is excluded outright, everything routes through the Recycle&nbsp;Bin, and locked files are skipped silently — no endless Retry / Skip / Ignore dialogs.</p>
-          <div class="tags">
-            <span class="tag pro">Pro</span><span class="tag">24-hour rule</span>
-            <span class="tag">Downloads excluded</span><span class="tag">Recycle Bin</span>
-          </div>
-        </div>
-        <div class="shot"><img src="media/safecleaner.png" alt="FlowDeck Safe Cleaner previewing unused temporary and cache files before removal" loading="lazy" /></div>
-      </div>
-
-      <div class="feature flip rv">
-        <div class="txt">
-          <h3>Disk health that reads, and never repairs behind your back.</h3>
-          <p>SMART-style rows for every drive plus a strictly read-only CHKDSK pass. No <code>/f</code>, no <code>/r</code>, no format — FlowDeck reports what the drive says and leaves the decision, and the repair, entirely to you.</p>
-          <div class="tags">
-            <span class="tag pro">Pro</span><span class="tag">SMART-style rows</span>
-            <span class="tag">Read-only CHKDSK</span><span class="tag">No destructive flags</span>
-          </div>
-        </div>
-        <div class="shot"><img src="media/Disk%20health.png" alt="FlowDeck Disk health with SMART-style rows and read-only CHKDSK results" loading="lazy" /></div>
-      </div>
+<section id="security">
+  <div class="wrap">
+    <div class="sectionHead rv">
+      <p class="eyebrow">Security and updates · refreshed daily</p>
+      <h2>Know which apps attackers are targeting.</h2>
+      <p>Once a day PC Care downloads two public lists and compares them with your installed apps on your PC. Your app list never leaves the computer.</p>
     </div>
-  </section>
+
+      <div class="feature rv">
+        <div class="txt">
+          <h3>Actively exploited security holes.</h3>
+          <p>From the U.S. CISA Known Exploited Vulnerabilities catalogue: if apps like Chrome, Edge, Firefox, Acrobat, WinRAR, 7-Zip, Zoom, Office or Java have had holes used in real attacks recently, PC Care tells you to keep them updated.</p>
+          <div class="tags"><span class="tag free">Free in beta</span><span class="tag">CISA KEV</span><span class="tag">Daily refresh</span></div>
+        </div>
+        <div class="shot"><img src="media/pccare-check.jpg" alt="PC Care Check screen with security notes (sample data)" loading="lazy" /></div>
+      </div>
+
+      <div class="feature flip rv">
+        <div class="txt">
+          <h3>Software that no longer gets security fixes.</h3>
+          <p>From endoflife.date: old Python, .NET, Java, Node.js, Office or Firefox versions past their end of life, newer releases within your version, and whether your Windows 11 version still gets updates. Windows 10 PCs see their Extended Security Updates status (to 12 October 2027).</p>
+          <div class="tags"><span class="tag free">Free in beta</span><span class="tag">End-of-life dates</span><span class="tag">Windows 10 ESU</span><span class="tag">Windows 11 versions</span></div>
+        </div>
+        
+      </div>
+    <p class="note rv">Not antivirus. Public lists can be incomplete or late, and PC Care cannot always tell your exact version, so a finding (or no finding) is guidance, not a guarantee.</p>
+  </div>
+</section>
 </div>
 
 <!-- SAFETY -->
@@ -500,63 +481,60 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
   <div class="wrap">
     <div class="sectionHead rv">
       <p class="eyebrow">The safety contract</p>
-      <h2>Preview first. Always. By design.</h2>
-      <p>Preview-before-execute is enforced in FlowDeck's architecture, not as a UI convention — the executor refuses risky work that was never explicitly confirmed.</p>
+      <h2>Preview first. Always. Enforced in the code.</h2>
+      <p>The part of PC Care that changes your PC checks every request itself. The screen can ask; it cannot decide.</p>
     </div>
     <div class="grid3 rv">
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></div><h4>Preview before every change</h4><p>What will change, the risk level, and the exact command — shown before anything runs. This cannot be switched off.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2m2 0v14a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V6"/><path d="M10 11v6M14 11v6"/></svg></div><h4>Recycle Bin, not oblivion</h4><p>Clean and delete paths soft-delete to the Recycle Bin, and a path-risk block list keeps critical system locations off limits.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="10" width="17" height="11" rx="2"/><path d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3"/></svg></div><h4>Stays on your device</h4><p>History and permissions live in a local SQLite database. No account, no ads, no behavioural analytics, no remote telemetry.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9.5 9.5h5v5h-5z"/><path d="M10 2v4M14 2v4M10 18v4M14 18v4M2 10h4M2 14h4M18 10h4M18 14h4"/></svg></div><h4>Ask FlowDeck runs locally</h4><p>Local MiniLM routing turns plain questions into real actions. It will never invent a kill or a delete — and it isn't ChatGPT.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg></div><h4>Undo where undo is possible</h4><p>Confirmed actions are logged with Rewind offered wherever a genuine undo plan exists. Startup items are disabled, never deleted.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 4.5 6v6c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6Z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg></div><h4>Honest about its limits</h4><p>FlowDeck is not antivirus and makes no fake FPS-boost claims. Windows Security and Windows Update are linked, never faked.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></div><h4>Preview before every change</h4><p>What will change, what won't be touched and how to undo it, shown before anything runs. Your approval is tied to that exact preview, works once and expires after 30 minutes.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2m2 0v14a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V6"/></svg></div><h4>Recycle Bin, never a silent delete</h4><p>Removed files go to the Windows Recycle Bin. Files in use or changed since the preview are skipped and listed.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="10" width="17" height="11" rx="2"/><path d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3"/></svg></div><h4>Protected folders</h4><p>Windows, Program Files, ProgramData, app data, user profile roots, OneDrive, network paths, links and junctions are refused, checked twice.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9.5 9.5h5v5h-5z"/></svg></div><h4>Works on your PC</h4><p>No account, ads, telemetry or crash uploads. The only downloads are the two public security lists, and you can switch them off.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg></div><h4>Honest undo</h4><p>History shows every change. Undo opens the Recycle Bin or System Restore, the real Windows tools, instead of pretending.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 4.5 6v6c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6Z"/><path d="m9 12 2 2 4-4"/></svg></div><h4>Hardened app</h4><p>Electron 45 with security fuses, a locked-down interface, no background self-updates and no PowerShell policy bypass.</p></div>
     </div>
   </div>
 </section>
 
 <!-- EDITIONS -->
 <div class="panel">
-  <section id="editions">
-    <div class="wrap">
-      <div class="sectionHead rv">
-        <p class="eyebrow">Editions</p>
-        <h2>Free right now. Pro when you're ready.</h2>
-        <p>The core features are available free of charge today, with no payment required. Pro pricing isn't available yet — stay tuned.</p>
-      </div>
-      <div class="editions rv">
-        <div class="tableScroll">
+<section id="editions">
+  <div class="wrap">
+    <div class="sectionHead rv">
+      <p class="eyebrow">Editions</p>
+      <h2>Free during the Founders beta.</h2>
+      <p>Everything below is free while the beta runs. When Pro launches, the beta end date will be shown in the app and here first; Free features will keep working and nothing you saved is lost.</p>
+    </div>
+    <div class="editions rv">
+      <div class="tableScroll">
         <table>
-          <thead><tr><th>Feature</th><th>Free</th><th class="proHead">Pro trial · 15 days</th></tr></thead>
+          <thead><tr><th>Feature</th><th>Beta (now)</th><th class="proHead">After launch</th></tr></thead>
           <tbody>
-            <tr><td>Home &amp; Device Summary</td><td class="yes">Included</td><td class="yes">Included</td></tr>
-            <tr><td>Full Checkup &amp; Storage</td><td class="yes">Included</td><td class="yes">Included</td></tr>
-            <tr><td>History &amp; Ask FlowDeck</td><td class="yes">Included</td><td class="yes">Included</td></tr>
-            <tr><td>What's running &amp; Startup apps</td><td class="yes">Included</td><td class="yes">Included</td></tr>
-            <tr><td>Optimize presets</td><td class="no">—</td><td class="yes">Included</td></tr>
-            <tr><td>Safe Cleaner</td><td class="no">—</td><td class="yes">Included</td></tr>
-            <tr><td>Live sensors &amp; Disk health</td><td class="no">—</td><td class="yes">Included</td></tr>
-            <tr><td>Studio tools</td><td class="no">—</td><td class="yes">Included</td></tr>
+            <tr><td>Home status, live readings, Check</td><td class="yes">Free</td><td class="yes">Free</td></tr>
+            <tr><td>Daily security and end-of-life check</td><td class="yes">Free</td><td class="yes">Free</td></tr>
+            <tr><td>Space: folders, temporary files, Recycle Bin</td><td class="yes">Free</td><td class="yes">Free</td></tr>
+            <tr><td>Protect: restore points, workspaces, history and undo</td><td class="yes">Free</td><td class="yes">Free (recovery is never paid)</td></tr>
+            <tr><td>Ask (on-device AI)</td><td class="no">Next update</td><td class="yes">Free</td></tr>
+            <tr><td>Deeper tools (to be announced)</td><td class="no">—</td><td class="yes">Pro</td></tr>
           </tbody>
         </table>
-        </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 </div>
 
 <!-- CLOSING -->
 <div class="closing">
   <div class="wrap">
     <h2>PC care that shows its work.</h2>
-    <p>Install FlowDeck, get 15 days of every Pro tool, and keep using the core features free of charge afterwards.</p>
+    <p>Download the beta, unzip it, and run “The Streamic PC Care.exe”. Windows may warn that the app is new; choose More info, then Run anyway.</p>
     <div class="cta">
-      <a class="btn btn-primary" href="https://github.com/Thestreamic/FlowDeck/releases/download/1.0.1/FlowDeck.Setup.1.0.1.exe">
-        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1v9m0 0L4.5 6.5M8 10l3.5-3.5M2 12v1.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Download FlowDeck 1.0.1
+      <a class="btn btn-primary" href="https://github.com/Thestreamic/FlowDeck/releases/download/2.0.0-beta.1/The-Streamic-PC-Care-2.0.0-beta.1-win.zip"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1v9m0 0L4.5 6.5M8 10l3.5-3.5M2 12v1.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Download PC Care 2.0.0-beta.1
       </a>
-      <a class="btn btn-ghost" href="#editions">Compare editions</a>
+      <a class="btn btn-ghost" href="help.html">Read the help</a>
     </div>
-    <p class="finePrint" style="margin-bottom:0">Core free · 15-day Pro trial · 64-bit Windows 10/11</p>
+    <p class="finePrint" style="margin-bottom:0">Free beta · no support service · 64-bit Windows 10/11 · by downloading you agree to the <a href="pccare-eula.html">Licence Agreement</a></p>
   </div>
 </div>
 
@@ -565,33 +543,21 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
     <div class="footer-grid">
       <div>
         <div class="footer-brand">The Streamic</div>
-        <div class="footer-tagline">Media &amp; Broadcast IT Analysis</div>
-        <p class="footer-tag">Independent broadcast &amp; streaming technology journalism. FlowDeck is built by The Streamic for people who want their PC cared for locally, with nothing sent away.</p>
-        <div class="footer-social">
-          <a href="https://twitter.com/thestreamic" target="_blank" rel="noopener noreferrer">
-            <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            @thestreamic
-          </a>
-          <a href="https://www.linkedin.com/company/thestreamic" target="_blank" rel="noopener noreferrer">
-            <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-            TheStreamic
-          </a>
-        </div>
+        <div class="footer-tagline">PC Care for Windows PCs</div>
+        <p class="footer-tag">Windows PC Health, Diagnostics &amp; Safe Maintenance, built by The Streamic for people who want their PC looked after on the PC itself, with nothing sent away.</p>
       </div>
       <div class="footer-col">
-        <h4>FlowDeck</h4>
-        <a href="#overview">Features</a>
-        <a href="#pro">Pro tools</a>
-        <a href="#editions">Editions</a>
-        <a href="https://github.com/Thestreamic/FlowDeck/releases/download/1.0.1/FlowDeck.Setup.1.0.1.exe">Download</a>
+        <h4>PC Care</h4>
+        <a href="index.html#overview">Features</a>
+        <a href="help.html">Help &amp; FAQ</a>
+        <a href="https://github.com/Thestreamic/FlowDeck/releases/download/2.0.0-beta.1/The-Streamic-PC-Care-2.0.0-beta.1-win.zip">Download beta</a>
+        <a href="https://github.com/Thestreamic/FlowDeck/releases/download/1.0.1/FlowDeck.Setup.1.0.1.exe">Previous version: FlowDeck 1.0.1</a>
       </div>
       <div class="footer-col">
-        <h4>The Streamic Coverage</h4>
-        <a href="https://www.thestreamic.in/ai-post-production.html" target="_blank" rel="noopener noreferrer">AI in Broadcasting</a>
-        <a href="https://www.thestreamic.in/howto.html" target="_blank" rel="noopener noreferrer">How-To Guides</a>
-        <a href="https://www.thestreamic.in/post-production-workflows.html" target="_blank" rel="noopener noreferrer">Post Production Workflows</a>
-        <a href="https://www.thestreamic.in/insights.html" target="_blank" rel="noopener noreferrer">Expert Insights</a>
-        <a href="https://www.thestreamic.in/editorsdesk.html" target="_blank" rel="noopener noreferrer">Editorial Insights</a>
+        <h4>Legal</h4>
+        <a href="pccare-eula.html">Licence Agreement</a>
+        <a href="flowdeck-privacy-policy.html">Privacy Policy</a>
+        <a href=".well-known/security.txt">Report a security problem</a>
       </div>
       <div class="footer-col">
         <h4>Dublin, Ireland</h4>
@@ -602,8 +568,8 @@ tbody tr:hover td:last-child{background:rgba(155,123,255,.1)}
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="legal">Core features available free of charge <span class="beta-whisper">(beta)</span>. Runs on your computer. No account, no ads, no telemetry. FlowDeck and The Streamic trademarks are used under The Streamic.</span>
-      <span>&copy; 2026 FlowDeck · The Streamic · thestreamic.in</span>
+      <span class="legal">The Streamic PC Care is provided by Prerak Mehta, trading as The Streamic, Dublin, Ireland. Free beta with no support service. Not antivirus and not a backup tool; it does not promise a faster PC. Windows is a trademark of the Microsoft group of companies. This site uses no cookies, analytics or third-party fonts.</span>
+      <span>&copy; 2026 The Streamic · thestreamic.in</span>
     </div>
   </div>
 </footer>
