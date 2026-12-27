@@ -1,6 +1,6 @@
 # Help: The Streamic PC Care
 
-Version 2.1.0 · Updated 27 December 2026. PC Care was previously called FlowDeck.
+Version 2.1.1 · Updated 27 December 2026. PC Care was previously called FlowDeck.
 
 ## Get PC Care
 
@@ -14,7 +14,8 @@ It needs 64-bit Windows 10 (version 2004 or later) or Windows 11. It runs as a n
 - **Check**: the security check, Windows services and live health readings. Read-only.
 - **What went wrong**: crashes, blue screens, drive warnings and failures that Windows recorded, grouped and explained. Read-only.
 - **Updates**: newer versions of your installed apps. Choose, preview, then update.
-- **Space**: folders ranked by size, and **Find temporary files**.
+- **Space**: **Find unwanted files** clears temporary files and caches. Below it, your own folders ranked by size.
+- **To review**: your own files that you chose to remove, waiting for your decision.
 - **Protect**: make a System Restore point, save or reopen a workspace, see History with undo, and **Clear history**.
 - **My PC**: model, hardware, drives, battery and installed apps, a PDF report, and your other PCs.
 - **Ask**: type what you want and Ask opens the right page or preview. It matches words; it is not a chatbot.
@@ -25,7 +26,17 @@ Every change starts as a preview: what will change and whether it can be undone.
 
 When you remove files, PC Care refuses Windows, Program Files, ProgramData, app data, user profile folders themselves, OneDrive, network drives, links and junctions. Files that are in use, or changed after the preview, are skipped and listed.
 
+## Cleaning up
+
+**Temporary files and caches** go to the Recycle Bin after a preview: temporary files and error reports older than 3 days, old graphics cache, and browser caches. Close your browser first to include its cache. Logins, history and bookmarks are not touched. You get the space back when you empty the Recycle Bin.
+
+**Old Windows Update files** can only be removed by Windows. Space has a button that opens Windows' own clean-up, which deletes them permanently.
+
+**Your own files** never go straight to the Recycle Bin. They move to a folder called **PC Care - To be reviewed** in your user folder, or on the same drive as the file. PC Care puts a shortcut on your desktop and reminds you when it starts. On the **To review** page, choose **Put back** or **Move to Recycle Bin**. PC Care never empties the folder by itself.
+
 ## Undo
+
+- **Moved to the review folder**: To review > **Put back**, or Protect > History > Undo. If a new file has the old name, both are kept.
 
 - **Moved to the Recycle Bin**: Protect > History > Undo opens the Recycle Bin. Select the items and choose **Restore**.
 - **Restore point**: Undo opens Windows System Restore. A restore point covers Windows settings, drivers and programs, **not your personal files**.
@@ -79,7 +90,7 @@ No account, ads, analytics, telemetry or crash uploads. We never receive your fi
 
 **Will it make my PC faster?** It does not promise that. It shows what uses your space and resources, and lets you decide.
 
-**How do I remove PC Care?** Uninstall it in Settings > Apps. For the Store edition, Windows also removes its history and settings. PDF reports and shared summaries stay until you delete them.
+**How do I remove PC Care?** Uninstall it in Settings > Apps. For the Store edition, Windows also removes its history and settings. Files in the review folder stay, with a note of where they came from, so check that folder first. PDF reports and shared summaries stay until you delete them.
 
 ## Report a security problem
 
