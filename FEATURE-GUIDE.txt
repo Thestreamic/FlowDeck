@@ -1,20 +1,15 @@
 The Streamic PC Care: Feature Guide
-Version 2.0.0-beta.1 (Founders beta) · 26 December 2026 · previously FlowDeck
+Version 2.1.0 · 27 December 2026 · previously FlowDeck
 
-Positioning: PC Care for Windows PCs
-Category: Windows PC Health, Diagnostics & Safe Maintenance
-Tagline: Understand your PC. Change only what you approve.
+One paid Microsoft Store app with every feature and a 7-day free trial (coming soon).
 
-IN THIS BETA (all free)
-- Home: plain status sentence, summary tiles, up to 3 suggestions, live readings
-- Check: daily security and end-of-life check (CISA KEV + endoflife.date), Windows 10 ESU and Windows 11 version status, health readings
-- Space: folder sizes, old temporary files (7-day rule), move to Recycle Bin with protected-folder guard
-- Protect: System Restore points with real date, workspaces, history with undo, clear history
-- First-run licence acceptance; licence, privacy and third-party notices in the app
+- Home: one plain sentence, summary tiles, suggestions, live readings
+- Check: security and end-of-life check (CISA, endoflife.date), Windows services
+- What went wrong: crashes and failures grouped and explained; optional AI with your own Groq key
+- Updates: update installed apps with Windows Package Manager, after a preview
+- Space: folder sizes and temporary files, Recycle Bin only
+- Protect: restore points, workspaces, history and undo
+- My PC: hardware and app list, PDF report, up to 10 PCs through a shared folder
+- Ask: type what you want; it opens the right page or preview
 
-NOT IN THIS BETA
-- Ask model (next update)
-- FlowDeck 1.0.1 tools: Optimize presets, live sensors, Safe Cleaner, disk health (FlowDeck 1.0.1 stays downloadable)
-
-NEVER
-- Changes without a preview and approval; registry cleaning; driver updates; RAM boosting; speed promises; telemetry
+Not antivirus, not a backup tool, no speed promises.

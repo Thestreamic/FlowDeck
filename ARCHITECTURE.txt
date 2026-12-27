@@ -1,13 +1,9 @@
-The Streamic PC Care: Architecture (summary)
-Version 2.0.0-beta.1 · 26 December 2026
+# The Streamic PC Care: Architecture
 
-Electron 45 + TypeScript + React. No native modules: SQLite via sql.js (WebAssembly, crash-safe saves with a backup copy),
-Ask via ONNX Runtime WebAssembly with a model shipped in the app (never downloaded while running).
-
-Safety: the interface can only request named actions. The main process builds every action, stores it with a SHA-256
-approval hash, and the executor runs it only with that hash, once, within 30 minutes. File changes are typed operations
-(move to Recycle Bin, restore point) checked by PathGuard at preview and again before acting. High-risk actions need a
-native Windows dialog. IPC accepts only PC Care's own pages. Electron fuses disable RunAsNode, NODE_OPTIONS and
-inspector flags and enforce ASAR integrity.
-
-Network: only the daily public security lists (cisa.gov, endoflife.date), switchable off. Full source docs: ARCHITECTURE.md in the app repository.
+- Electron 45, TypeScript, React. SQLite (sql.js) for history and settings. PowerShell for read-only Windows checks. Windows Package Manager for app updates.
+- The interface runs sandboxed on `pccare://app/` and reaches Windows only through the typed channels in `src/shared/ipc-contract.ts`.
+- Every change is a typed operation stored by the main process. The approval is tied to a SHA-256 of the exact preview, works once and expires after 30 minutes (`action-executor.ts`).
+- `path-guard.ts` refuses protected folders, checked at preview and again before acting.
+- Network: CISA and endoflife.date (daily, optional), Groq (off by default, exact text approved each time), winget (its own process). No telemetry.
+- Ask is a word matcher (`intent-router.ts`). Problem explanations are a built-in guide (`crash-guide.ts`). No AI model ships with the app.
+- Licensing: none in the app. The Microsoft Store runs the trial and sale. See `store/PUBLISH.md`.

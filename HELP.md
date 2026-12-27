@@ -1,0 +1,86 @@
+# Help: The Streamic PC Care
+
+Version 2.1.0 · Updated 27 December 2026. PC Care was previously called FlowDeck.
+
+## Get PC Care
+
+PC Care is coming to the Microsoft Store as a paid app with a 7-day free trial. All features work during the trial. When it ends, Windows asks you to buy PC Care before it opens again. You are not charged automatically. It is a one-time purchase, not a subscription.
+
+It needs 64-bit Windows 10 (version 2004 or later) or Windows 11. It runs as a normal user, without administrator rights. On first start you read and accept the Licence Agreement.
+
+## The pages
+
+- **Home**: one sentence on how your PC is doing, summary tiles, up to three suggestions and live readings.
+- **Check**: the security check, Windows services and live health readings. Read-only.
+- **What went wrong**: crashes, blue screens, drive warnings and failures that Windows recorded, grouped and explained. Read-only.
+- **Updates**: newer versions of your installed apps. Choose, preview, then update.
+- **Space**: folders ranked by size, and **Find temporary files**.
+- **Protect**: make a System Restore point, save or reopen a workspace, see History with undo, and **Clear history**.
+- **My PC**: model, hardware, drives, battery and installed apps, a PDF report, and your other PCs.
+- **Ask**: type what you want and Ask opens the right page or preview. It matches words; it is not a chatbot.
+
+## How changes work
+
+Every change starts as a preview: what will change and whether it can be undone. The approval works once, for that exact preview, for 30 minutes. Higher-risk changes also show a Windows confirmation box.
+
+When you remove files, PC Care refuses Windows, Program Files, ProgramData, app data, user profile folders themselves, OneDrive, network drives, links and junctions. Files that are in use, or changed after the preview, are skipped and listed.
+
+## Undo
+
+- **Moved to the Recycle Bin**: Protect > History > Undo opens the Recycle Bin. Select the items and choose **Restore**.
+- **Restore point**: Undo opens Windows System Restore. A restore point covers Windows settings, drivers and programs, **not your personal files**.
+- **App updates cannot be undone from PC Care.** Save your work first.
+
+Keep your own backups of important files.
+
+## Security and updates check
+
+Once a day PC Care downloads two public lists: CISA's catalogue of security holes used in real attacks, and endoflife.date's support dates. It compares them with your apps on your PC. Untick **Daily check** to stop the downloads.
+
+- **Attention**: the software no longer gets security fixes. Update it, or uninstall it if you do not use it.
+- **Watch**: a hole in this app has been used in attacks somewhere, or a newer release exists. It does not mean your PC was attacked. Make sure the app is up to date.
+- **Windows 10**: security updates continue to 12 October 2027 only on PCs enrolled in Extended Security Updates. Check Settings > Windows Update.
+
+PC Care is not antivirus. Keep Windows Security turned on.
+
+## What went wrong
+
+Choose today, 7 days or 30 days, then **Explain**. You see what usually causes the problem, what you can try, and other problems from around the same time. The explanations come from a built-in guide. They are general information, not a diagnosis.
+
+**AI explanations are optional and off.** To use them you need your own Groq account and key. PC Care shows the exact text before each send and labels the answer as AI-generated. Answers can be wrong. "Turn off and delete key" stops it.
+
+## Updating apps
+
+PC Care uses Microsoft's Windows Package Manager, which is part of current Windows. It only updates apps you already have and have ticked. Each update comes from that app's maker, under the maker's terms. An app may close, and Windows may ask for permission. If the page says updates are not available, install **App Installer** from the Microsoft Store. On a work PC, ask your IT team first.
+
+## PC report
+
+Choose whether to include the serial number and the list of apps, then **Save PDF report**. The file is saved only where you choose. Check it before you share it.
+
+## Your other PCs
+
+1. Install PC Care on each PC.
+2. On each one, open **My PC** and choose the same shared folder, for example in OneDrive or on a network drive.
+3. Give the PC a name and press **Add this PC**. Press **Update this PC** when you want a fresh summary.
+
+You can see up to 10 PCs. A summary holds the name, Windows version, free space and titles of findings, which can include app names. Anyone who can open the folder can read it. PC Care cannot control another PC. Press **Remove this PC** before you uninstall.
+
+## Privacy in one paragraph
+
+No account, ads, analytics, telemetry or crash uploads. We never receive your files, app list or history. PC Care connects for the daily security lists, when you open Updates or install an update, when you send a question to Groq, and when you click a link. Full details: [Privacy Policy](flowdeck-privacy-policy.html).
+
+## Common questions
+
+**I used the free beta. What now?** Your copy keeps working under the terms you accepted with it. It will not get the new features. If you are on the founders list, the founders' price still stands; email us once PC Care is in the Store.
+
+**How do refunds work?** Microsoft takes payment and handles Store refunds. Your legal rights as a consumer also apply.
+
+**Is there support?** You can report a fault to feedback@thestreamic.in. We aim to reply within 10 working days. There is no phone, live or remote support.
+
+**Will it make my PC faster?** It does not promise that. It shows what uses your space and resources, and lets you decide.
+
+**How do I remove PC Care?** Uninstall it in Settings > Apps. For the Store edition, Windows also removes its history and settings. PDF reports and shared summaries stay until you delete them.
+
+## Report a security problem
+
+Email feedback@thestreamic.in with the subject "PC Care security". Please do not publish details until a fix is available or 90 days have passed.
