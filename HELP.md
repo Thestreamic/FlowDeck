@@ -1,6 +1,6 @@
 # Help: The Streamic PC Care
 
-Version 2.1.1 · Updated 27 December 2026. PC Care was previously called FlowDeck.
+Version 2.2.0 · Updated 29 December 2026. PC Care was previously called FlowDeck.
 
 ## Get PC Care
 
@@ -11,6 +11,7 @@ It needs 64-bit Windows 10 (version 2004 or later) or Windows 11. It runs as a n
 ## The pages
 
 - **Home**: one sentence on how your PC is doing, summary tiles, up to three suggestions and live readings.
+- **Security**: Windows protection, what changed, alerts and the privacy lock.
 - **Check**: the security check, Windows services and live health readings. Read-only.
 - **What went wrong**: crashes, blue screens, drive warnings and failures that Windows recorded, grouped and explained. Read-only.
 - **Updates**: newer versions of your installed apps. Choose, preview, then update.
@@ -44,6 +45,22 @@ When you remove files, PC Care refuses Windows, Program Files, ProgramData, app 
 
 Keep your own backups of important files.
 
+## Security
+
+The **Security** page shows whether Windows' protections are on: virus protection, tamper protection, ransomware protection, firewall, unsafe app warnings, admin prompts, Secure Boot, TPM, drive encryption, memory integrity and Remote Desktop. "Unable to verify" means Windows did not answer.
+
+**What changed** compares your PC with the last check: startup apps, services, scheduled tasks, trusted certificates, Defender exclusions, network settings, browser extensions and publishers. Each alert says what was seen, what cannot be known and what to do. The first check learns what is normal. Choose **I expected this** if you made the change.
+
+**Scan with Defender** runs Microsoft Defender's quick scan. PC Care never deletes or quarantines anything itself.
+
+**Keep watching in the background** checks every 30 minutes and starts PC Care with Windows. It is off until you turn it on. When it is on, closing the window leaves PC Care by the clock; right-click its icon to quit.
+
+**Email alerts** go from your own Gmail, Yahoo or iCloud address to yourself. You need an app password from your email provider. The email says only that there is an alert. Outlook.com is not supported.
+
+**Privacy lock** lists every connection PC Care started. Its window can reach only the two public security lists.
+
+PC Care works alongside your antivirus and does not replace it. No app can stop or see every attack.
+
 ## Security and updates check
 
 Once a day PC Care downloads two public lists: CISA's catalogue of security holes used in real attacks, and endoflife.date's support dates. It compares them with your apps on your PC. Untick **Daily check** to stop the downloads.
@@ -58,7 +75,7 @@ PC Care is not antivirus. Keep Windows Security turned on.
 
 Choose today, 7 days or 30 days, then **Explain**. You see what usually causes the problem, what you can try, and other problems from around the same time. The explanations come from a built-in guide. They are general information, not a diagnosis.
 
-**AI explanations are optional and off.** To use them you need your own Groq account and key. PC Care shows the exact text before each send and labels the answer as AI-generated. Answers can be wrong. "Turn off and delete key" stops it.
+**No AI.** PC Care no longer connects to any AI service, and nothing on this page is sent anywhere.
 
 ## Updating apps
 
@@ -78,7 +95,7 @@ You can see up to 10 PCs. A summary holds the name, Windows version, free space 
 
 ## Privacy in one paragraph
 
-No account, ads, analytics, telemetry or crash uploads. We never receive your files, app list or history. PC Care connects for the daily security lists, when you open Updates or install an update, when you send a question to Groq, and when you click a link. Full details: [Privacy Policy](flowdeck-privacy-policy.html).
+No account, ads, analytics, telemetry or crash uploads. We never receive your files, app list or history. PC Care connects for the daily security lists, when you open Updates or install an update, when it sends an email alert you turned on, and when you click a link. Full details: [Privacy Policy](flowdeck-privacy-policy.html).
 
 ## Common questions
 

@@ -4,6 +4,7 @@
 - The interface runs sandboxed on `pccare://app/` and reaches Windows only through the typed channels in `src/shared/ipc-contract.ts`.
 - Every change is a typed operation stored by the main process. The approval is tied to a SHA-256 of the exact preview, works once and expires after 30 minutes (`action-executor.ts`).
 - `path-guard.ts` refuses protected folders, checked at preview and again before acting.
-- Network: CISA and endoflife.date (daily, optional), Groq (off by default, exact text approved each time), winget (its own process). No telemetry.
+- Network: CISA and endoflife.date (daily, optional), the user's own mail server for alerts (off by default, fixed text, `mail-service.ts`), winget (its own process). Chromium traffic is limited to the two list hosts (`connection-log.ts`). No telemetry.
+- Security page: one constant read-only script (`guard-service.ts`), pure rules (`guard-rules.ts`), baseline and alerts in the local database. No service, driver or administrator rights.
 - Ask is a word matcher (`intent-router.ts`). Problem explanations are a built-in guide (`crash-guide.ts`). No AI model ships with the app.
 - Licensing: none in the app. The Microsoft Store runs the trial and sale. See `store/PUBLISH.md`.

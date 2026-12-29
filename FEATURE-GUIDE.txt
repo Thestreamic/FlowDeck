@@ -1,11 +1,12 @@
 The Streamic PC Care: Feature Guide
-Version 2.1.1 · 27 December 2026 · previously FlowDeck
+Version 2.2.0 · 29 December 2026 · previously FlowDeck
 
 One paid Microsoft Store app with every feature and a 7-day free trial (coming soon).
 
 - Home: one plain sentence, summary tiles, suggestions, live readings
 - Check: security and end-of-life check (CISA, endoflife.date), Windows services
-- What went wrong: crashes and failures grouped and explained; optional AI with your own Groq key
+- Security: Windows protection status, alerts when something changes, Defender scans, connection log
+- What went wrong: crashes and failures grouped and explained
 - Updates: update installed apps with Windows Package Manager, after a preview
 - Space: clears temporary files and caches; shows folder sizes
 - To review: your own files wait in a review folder, never straight to the Recycle Bin
