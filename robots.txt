@@ -3,4 +3,4 @@ Allow: /
 Disallow: /index-previous-backup.html
 Disallow: /index-light-version.html
 
-Sitemap: https://flowdeck.thestreamic.in/sitemap.xml
+Sitemap: https://pccare.thestreamic.in/sitemap.xml

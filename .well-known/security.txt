@@ -1,5 +1,5 @@
 Contact: mailto:feedback@thestreamic.in
 Expires: 2027-12-31T23:59:59.000Z
 Preferred-Languages: en
-Canonical: https://flowdeck.thestreamic.in/.well-known/security.txt
-Policy: https://flowdeck.thestreamic.in/help.html
+Canonical: https://pccare.thestreamic.in/.well-known/security.txt
+Policy: https://pccare.thestreamic.in/help.html
