@@ -1,6 +1,6 @@
 # Help: The Streamic PC Care
 
-Version 2.2.0 · Updated 29 December 2026. PC Care was previously called FlowDeck.
+Version 2.2.1 · Updated 29 December 2026. PC Care was previously called FlowDeck.
 
 ## Get PC Care
 
@@ -47,7 +47,7 @@ Keep your own backups of important files.
 
 ## Security
 
-The **Security** page shows whether Windows' protections are on: virus protection, tamper protection, ransomware protection, firewall, unsafe app warnings, admin prompts, Secure Boot, TPM, drive encryption, memory integrity and Remote Desktop. "Unable to verify" means Windows did not answer.
+The **Security** page shows whether Windows' protections are on: virus protection, tamper protection, ransomware protection, firewall, unsafe app warnings, admin prompts, Secure Boot, TPM, drive encryption, memory integrity and Remote Desktop. "Unable to verify" means Windows did not answer. **Open in Windows** takes you to the setting. When you turn it on, PC Care updates by itself, usually within seconds. Some settings need a restart first.
 
 **What changed** compares your PC with the last check: startup apps, services, scheduled tasks, trusted certificates, Defender exclusions, network settings, browser extensions and publishers. Each alert says what was seen, what cannot be known and what to do. The first check learns what is normal. Choose **I expected this** if you made the change.
 
@@ -55,7 +55,7 @@ The **Security** page shows whether Windows' protections are on: virus protectio
 
 **Keep watching in the background** checks every 30 minutes and starts PC Care with Windows. It is off until you turn it on. When it is on, closing the window leaves PC Care by the clock; right-click its icon to quit.
 
-**Email alerts** go from your own Gmail, Yahoo or iCloud address to yourself. You need an app password from your email provider. The email says only that there is an alert. Outlook.com is not supported.
+**Email alerts** go from your own Gmail, Yahoo or iCloud address to yourself. Your normal password will not work: choose **Get an app password** in PC Care, follow the steps, and paste the 16 letters. For Gmail, 2-Step Verification must be on first. The email says only that there is an alert. Outlook.com is not supported.
 
 **Privacy lock** lists every connection PC Care started. Its window can reach only the two public security lists.
 
