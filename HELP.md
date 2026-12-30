@@ -1,6 +1,6 @@
 # Help: The Streamic PC Care
 
-Version 2.2.1 · Updated 29 December 2026. PC Care was previously called FlowDeck.
+Version 2.3.0 · Updated 29 December 2026. PC Care was previously called FlowDeck.
 
 ## Get PC Care
 
@@ -52,6 +52,8 @@ The **Security** page shows whether Windows' protections are on: virus protectio
 **What changed** compares your PC with the last check: startup apps, services, scheduled tasks, trusted certificates, Defender exclusions, network settings, browser extensions and publishers. Each alert says what was seen, what cannot be known and what to do. The first check learns what is normal. Choose **I expected this** if you made the change.
 
 **Scan with Defender** runs Microsoft Defender's quick scan. PC Care never deletes or quarantines anything itself.
+
+**Second opinion scan** compares files with 2,500 public rules written by security researchers. Choose **Scan Downloads**, a folder or a file. It runs only when you ask, sends nothing, and can take several minutes for a large folder; you can stop it. A match means "worth a second look", not "virus": safe files sometimes match. Choose **Check with Defender** to have Microsoft Defender scan that file, or **This is fine** if you know it. PC Care remembers your answer until the file changes. It skips photos, music and video in folders, files over 64 MB, online-only files and the contents of zip files.
 
 **Keep watching in the background** checks every 30 minutes and starts PC Care with Windows. It is off until you turn it on. When it is on, closing the window leaves PC Care by the clock; right-click its icon to quit.
 
