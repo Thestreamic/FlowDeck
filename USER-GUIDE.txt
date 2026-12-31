@@ -1,6 +1,6 @@
 # Help: The Streamic PC Care
 
-Version 2.4.0 · Updated 31 December 2026. PC Care was previously called FlowDeck.
+Version 2.4.1 · Updated 31 December 2026. PC Care was previously called FlowDeck.
 
 ## Get PC Care
 
