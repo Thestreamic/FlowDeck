@@ -454,5 +454,6 @@ const tg=document.querySelector('.nav-toggle'),mb=document.getElementById('navMo
 tg.addEventListener('click',()=>{const o=mb.classList.toggle('open');tg.setAttribute('aria-expanded',o)});
 mb.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mb.classList.remove('open');tg.setAttribute('aria-expanded',false)}));
 </script>
+<script src="store-link.js"></script>
 </body>
 </html>

@@ -4,7 +4,7 @@ Version 2.4.0 · Updated 31 December 2026. PC Care was previously called FlowDec
 
 ## Get PC Care
 
-PC Care is coming to the Microsoft Store as a paid app with a 7-day free trial. All features work during the trial. When it ends, Windows asks you to buy PC Care before it opens again. You are not charged automatically. It is a one-time purchase, not a subscription.
+PC Care is a paid Microsoft Store app with a 7-day free trial. See pccare.thestreamic.in for when you can get it. All features work during the trial. When it ends, Windows asks you to buy PC Care before it opens again. You are not charged automatically. It is a one-time purchase, not a subscription.
 
 It needs 64-bit Windows 10 (version 2004 or later) or Windows 11. It runs as a normal user, without administrator rights. On first start you read and accept the Licence Agreement.
 
