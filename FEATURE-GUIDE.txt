@@ -1,11 +1,11 @@
 The Streamic PC Care: Feature Guide
-Version 2.4.1 · 31 December 2026 · previously FlowDeck
+Version 2.5.0 · 31 December 2026 · previously FlowDeck
 
 One paid Microsoft Store app with every feature and a 7-day free trial.
 
 - Home: one plain sentence, summary tiles, suggestions, live readings
 - Check: security and end-of-life check (CISA, endoflife.date), Windows services
-- Security: incidents from Windows' own records, camera and microphone use, settings check, Defender and second opinion scans, alerts on this PC, by email and by WhatsApp, signed rule updates, PDF report
+- Security: incidents from Windows' own records, trackers inside your apps with one-click Stop, camera and microphone use, settings check, Defender and second opinion scans, alerts on this PC, by email and by WhatsApp, signed rule updates, PDF report
 - PC Care Security: the same security part as a small separate app
 - What went wrong: crashes and failures grouped and explained
 - Updates: update installed apps with Windows Package Manager, after a preview

@@ -1,6 +1,6 @@
 # Help: The Streamic PC Care
 
-Version 2.4.1 · Updated 31 December 2026. PC Care was previously called FlowDeck.
+Version 2.5.0 · Updated 31 December 2026. PC Care was previously called FlowDeck.
 
 ## Get PC Care
 
@@ -11,7 +11,7 @@ It needs 64-bit Windows 10 (version 2004 or later) or Windows 11. It runs as a n
 ## The pages
 
 - **Home**: one sentence on how your PC is doing, summary tiles, up to three suggestions and live readings.
-- **Security**: incidents, camera and microphone use, scans, settings check, alerts, updates and the privacy lock.
+- **Security**: incidents, trackers in your apps, camera and microphone use, scans, settings check, alerts, updates and the privacy lock.
 - **Check**: the security check, Windows services and live health readings. Read-only.
 - **What went wrong**: crashes, blue screens, drive warnings and failures that Windows recorded, grouped and explained. Read-only.
 - **Updates**: newer versions of your installed apps. Choose, preview, then update.
@@ -47,7 +47,7 @@ Keep your own backups of important files.
 
 ## Security
 
-The Security page has six tabs. **PC Care Security** is the same part as a small separate app. Use one or the other, so you do not get every alert twice.
+The Security page has seven tabs. **PC Care Security** is the same part as a small separate app. Use one or the other, so you do not get every alert twice.
 
 ### Overview: incidents
 
@@ -64,9 +64,26 @@ Every 6 hours it also looks for a new administrator or account, and for security
 
 Each incident shows what was seen, what to do, what to check first, and when it can be harmless. Choose **I dealt with it**, **I expected this** or **I will look later**. "I expected this" stops alerts for the same event, except for the most serious kinds. **Save report** makes a PDF.
 
-PC Care only reports. It does not block or remove anything. If you did not expect a critical incident, take the PC off the internet first, then follow the steps.
+For incidents, PC Care only reports. It does not block or remove anything. If you did not expect a critical incident, take the PC off the internet first, then follow the steps.
 
 **What changed** and **Windows protection** work as before: they compare your PC with the last check and show which protections are on. **Open in Windows** takes you to the setting.
+
+### Trackers
+
+Shows which apps on your PC send information to known trackers, or contain parts you may not expect. When an app does this for the first time, a message appears by the clock. **The app keeps working. Nothing is blocked until you press Stop.**
+
+PC Care looks at four things:
+
+- **Connections**: every 20 seconds (every minute on battery) it checks which apps are connected to a known tracker. It sees the address, never what is sent.
+- **Inside your apps**: once a day it looks for tracker names in the program files of installed apps, AI desktop apps included. Finding one does not prove that it is switched on.
+- **Browser links**: programs that registered themselves with Chrome, Edge, Brave or Firefox, so an extension can talk to them. Password managers do this too.
+- **Known hidden checks**: device checks inside apps that have been made public, such as "Umber Finch" in Claude Desktop versions from December 2026.
+
+Open an entry for the details: the address, the program, what is not known, and the steps. **Stop** blocks that tracker's addresses for every app on this PC, or puts that browser link on the browser's block list. Windows asks for permission each time. **Allow again** undoes it. If you press **This is fine**, PC Care stops mentioning it.
+
+Some apps may not work fully after Stop. If something breaks, press **Allow again**. Do this before you uninstall PC Care too, because blocks you made stay in Windows. After a browser link is blocked, the browser can say "managed by your organisation". That is normal.
+
+Limits: PC Care knows over 30 common trackers, not all of them. It can miss new or encrypted ones, very short connections, and trackers that run through the app maker's own website. When services share an address it can name the wrong one. It does not check web browsers, because websites have trackers of their own. A tracker is often lawful and described in the app's privacy policy.
 
 ### Camera and mic
 
