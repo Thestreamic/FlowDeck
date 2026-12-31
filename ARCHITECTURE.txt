@@ -3,9 +3,10 @@
 - Electron 45, TypeScript, React. SQLite (sql.js) for history and settings. PowerShell for read-only Windows checks. Windows Package Manager for app updates.
 - The interface runs sandboxed on `pccare://app/` and reaches Windows only through the typed channels in `src/shared/ipc-contract.ts`.
 - Every change is a typed operation stored by the main process. The approval is tied to a SHA-256 of the exact preview, works once and expires after 30 minutes (`action-executor.ts`).
+- The user's own files can only be moved to the review folder (`review-service.ts`). The executor refuses to recycle anything that is not in it, except the fixed cache list in `path-guard.ts`.
 - `path-guard.ts` refuses protected folders, checked at preview and again before acting.
-- Network: CISA and endoflife.date (daily, optional), the user's own mail server for alerts (off by default, fixed text, `mail-service.ts`), winget (its own process). Chromium traffic is limited to the two list hosts (`connection-log.ts`). No telemetry.
+- Network: CISA and endoflife.date (daily, optional), signed detection rules from pccare.thestreamic.in/updates (approved by the user), the user's own mail server and Meta account for alerts (off by default, fixed text), winget (its own process). Chromium traffic is limited to those list hosts and the updates folder (`connection-log.ts`). No telemetry.
 - Second opinion scan: YARA-X as WebAssembly in a worker (`scan-worker.ts`, `scan-engine.ts`), read-only. Rules: `resources/scanner/rules.json.gz`, only DRL, MIT, BSD and Apache rules from YARA Forge Core with score 75 or more. Tested on 29,907 clean files with no match (29 Dec 2026). Retest before changing the rules.
-- Security page: one constant read-only script (`guard-service.ts`), pure rules (`guard-rules.ts`), baseline and alerts in the local database. No service, driver or administrator rights.
+- Security: `security-core.ts` is shared by PC Care (`main.ts`) and the separate PC Care Security app (`security-app.ts`). Incidents: `src/main/incidents/`. No service, driver or administrator rights. Design, threat model, licences and test checklist: `docs/security/SECURITY-ARCHITECTURE.md`.
 - Ask is a word matcher (`intent-router.ts`). Problem explanations are a built-in guide (`crash-guide.ts`). No AI model ships with the app.
 - Licensing: none in the app. The Microsoft Store runs the trial and sale. See `store/PUBLISH.md`.

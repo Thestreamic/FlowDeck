@@ -1,6 +1,6 @@
 # Help: The Streamic PC Care
 
-Version 2.3.0 · Updated 29 December 2026. PC Care was previously called FlowDeck.
+Version 2.4.0 · Updated 31 December 2026. PC Care was previously called FlowDeck.
 
 ## Get PC Care
 
@@ -11,7 +11,7 @@ It needs 64-bit Windows 10 (version 2004 or later) or Windows 11. It runs as a n
 ## The pages
 
 - **Home**: one sentence on how your PC is doing, summary tiles, up to three suggestions and live readings.
-- **Security**: Windows protection, what changed, alerts and the privacy lock.
+- **Security**: incidents, camera and microphone use, scans, settings check, alerts, updates and the privacy lock.
 - **Check**: the security check, Windows services and live health readings. Read-only.
 - **What went wrong**: crashes, blue screens, drive warnings and failures that Windows recorded, grouped and explained. Read-only.
 - **Updates**: newer versions of your installed apps. Choose, preview, then update.
@@ -47,19 +47,57 @@ Keep your own backups of important files.
 
 ## Security
 
-The **Security** page shows whether Windows' protections are on: virus protection, tamper protection, ransomware protection, firewall, unsafe app warnings, admin prompts, Secure Boot, TPM, drive encryption, memory integrity and Remote Desktop. "Unable to verify" means Windows did not answer. **Open in Windows** takes you to the setting. When you turn it on, PC Care updates by itself, usually within seconds. Some settings need a restart first.
+The Security page has six tabs. **PC Care Security** is the same part as a small separate app. Use one or the other, so you do not get every alert twice.
 
-**What changed** compares your PC with the last check: startup apps, services, scheduled tasks, trusted certificates, Defender exclusions, network settings, browser extensions and publishers. Each alert says what was seen, what cannot be known and what to do. The first check learns what is normal. Choose **I expected this** if you made the change.
+### Overview: incidents
 
-**Scan with Defender** runs Microsoft Defender's quick scan. PC Care never deletes or quarantines anything itself.
+Every minute (every 3 minutes on battery) PC Care reads records that Windows keeps and looks for:
 
-**Second opinion scan** compares files with 2,500 public rules written by security researchers. Choose **Scan Downloads**, a folder or a file. It runs only when you ask, sends nothing, and can take several minutes for a large folder; you can stop it. A match means "worth a second look", not "virus": safe files sometimes match. Choose **Check with Defender** to have Microsoft Defender scan that file, or **This is fine** if you know it. PC Care remembers your answer until the file changes. It skips photos, music and video in folders, files over 64 MB, online-only files and the contents of zip files.
+- threats that Microsoft Defender found, removed or could not remove
+- virus protection being turned off
+- new background services that look like an attack
+- Windows records being wiped
+- someone connecting with Remote Desktop
+- hidden recording, or your camera or microphone starting while the PC is locked
 
-**Keep watching in the background** checks every 30 minutes and starts PC Care with Windows. It is off until you turn it on. When it is on, closing the window leaves PC Care by the clock; right-click its icon to quit.
+Every 6 hours it also looks for a new administrator or account, and for security settings that became weaker. Two different serious signs within 30 minutes become a critical incident.
 
-**Email alerts** go from your own Gmail, Yahoo or iCloud address to yourself. Your normal password will not work: choose **Get an app password** in PC Care, follow the steps, and paste the 16 letters. For Gmail, 2-Step Verification must be on first. The email says only that there is an alert. Outlook.com is not supported.
+Each incident shows what was seen, what to do, what to check first, and when it can be harmless. Choose **I dealt with it**, **I expected this** or **I will look later**. "I expected this" stops alerts for the same event, except for the most serious kinds. **Save report** makes a PDF.
 
-**Privacy lock** lists every connection PC Care started. Its window can reach only the two public security lists.
+PC Care only reports. It does not block or remove anything. If you did not expect a critical incident, take the PC off the internet first, then follow the steps.
+
+**What changed** and **Windows protection** work as before: they compare your PC with the last check and show which protections are on. **Open in Windows** takes you to the setting.
+
+### Camera and mic
+
+A list of programs that used your camera, microphone or screen, from Windows' own record. PC Care never opens them. **In use, no window** means the program shows no window now. Call apps that hide by the clock look like this too.
+
+Limits: keyboard loggers, some older screen recorders and programs with deep access to Windows do not appear. A browser appears as one program, not per website.
+
+### Scan
+
+**Scan with Defender** runs Microsoft Defender's quick scan. The **second opinion scan** compares files you choose with public rules written by security researchers. A match means "worth a second look", not "virus". It sends nothing, and skips photos, music and video in folders, files over 64 MB, online-only files and the contents of zip files.
+
+### Settings check
+
+Network, encryption, sign-in and account settings, read-only. "Unable to verify" means Windows did not answer. This is not a certificate or a compliance test.
+
+### Alerts
+
+- **Keep watching in the background** starts PC Care with Windows. It is off until you turn it on. Without it, PC Care watches only while it is open.
+- **On this PC**: a message that stays until you answer it, a flashing taskbar button and a red dot. Critical incidents are repeated up to four times.
+- **Email**: from your own Gmail, Yahoo or iCloud address to yourself. You need an **app password**, not your normal password; PC Care shows the steps. Outlook.com is not supported.
+- **WhatsApp**: through Meta's official business service and your own Meta account. Setting it up takes about 20 minutes, and Meta may charge a small fee per message. Email is easier and free.
+
+Messages say how serious it is, the kind of incident and the time. They never name your PC, files, programs or addresses, and never contain links. Several alerts are merged into one message. Use **Test** to check that they reach you. An alert can be late or not arrive if the PC is off, offline or attacked.
+
+IT teams can choose a folder for an **incident log** that Wazuh, Elastic, Splunk and similar tools can collect.
+
+### Updates and privacy
+
+**Detection rules** come from our website. PC Care tells you when new ones are ready. Choose **Approve and update**, or tick **Update this automatically from now on**. They are used only if our signature is valid and a test scan works; otherwise the old rules stay. You can also refresh the public security lists and Microsoft Defender's definitions here.
+
+**Privacy lock** lists every connection PC Care started.
 
 PC Care works alongside your antivirus and does not replace it. No app can stop or see every attack.
 
@@ -97,9 +135,11 @@ You can see up to 10 PCs. A summary holds the name, Windows version, free space 
 
 ## Privacy in one paragraph
 
-No account, ads, analytics, telemetry or crash uploads. We never receive your files, app list or history. PC Care connects for the daily security lists, when you open Updates or install an update, when it sends an email alert you turned on, and when you click a link. Full details: [Privacy Policy](flowdeck-privacy-policy.html).
+No account, ads, analytics, telemetry or crash uploads. We never receive your files, app list or history. PC Care connects for the daily security lists, when you open Updates or install an update, when it looks for or downloads detection rules, when it sends an email or WhatsApp alert you turned on, and when you click a link. Full details: [Privacy Policy](flowdeck-privacy-policy.html).
 
 ## Common questions
+
+**I got a critical alert. What now?** Open PC Care and read the incident. If you did not expect it, turn off Wi-Fi, do not sign in to your bank or email on that PC, and follow the steps. If money or accounts are involved, call your bank and the police.
 
 **I used the free beta. What now?** Your copy keeps working under the terms you accepted with it. It will not get the new features. If you are on the founders list, the founders' price still stands; email us once PC Care is in the Store.
 

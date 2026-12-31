@@ -1,0 +1,13 @@
+{
+ "format": 1,
+ "issued": "2026-12-31T19:46:29.383Z",
+ "rules": {
+  "version": "2026-12-27",
+  "count": 2500,
+  "file": "rules-2026-12-27.json.gz",
+  "bytes": 788006,
+  "sha256": "34c7601a6897d23c73fc85cb7c3ce6a8e113626a3c616936b731fd6a041cafdc",
+  "licences": "rules-2026-12-27.licences.txt",
+  "licencesSha256": "eb5cd6c3555ac86921725903df8a26a42bd36f58db6d491c84df21f00c164432"
+ }
+}
