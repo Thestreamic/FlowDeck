@@ -1,6 +1,6 @@
 # Help: The Streamic PC Care
 
-Version 2.5.3 · Updated 1 January 2027. PC Care was previously called FlowDeck.
+Version 2.5.4 · Updated 1 January 2027. PC Care was previously called FlowDeck.
 
 ## Get PC Care
 
@@ -15,7 +15,7 @@ It needs 64-bit Windows 10 (version 2004 or later) or Windows 11. It runs as a n
 - **Check**: the security check, Windows services and live health readings. Read-only. Click a card that needs something, and PC Care opens the right page or Windows setting.
 - **What went wrong**: crashes, blue screens, drive warnings and failures that Windows recorded, grouped and explained. Read-only.
 - **Updates**: newer versions of your installed apps. Choose, preview, then update.
-- **Space**: **Find unwanted files** clears temporary files and caches. Below it, your own folders ranked by size; they show at once and the sizes fill in.
+- **Space**: **Find unwanted files** clears temporary files and caches. Below it, your own folders ranked by size; they show at once and the sizes fill in. You can also look at a whole drive; Windows and installed programs cannot be moved.
 - **To review**: your own files that you chose to remove, waiting for your decision.
 - **Protect**: make a System Restore point, save or reopen a workspace, see History with undo, and **Clear history**.
 - **My PC**: model, hardware, drives, battery and installed apps, a PDF report, and your other PCs.
