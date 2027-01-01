@@ -1,6 +1,6 @@
 # Help: The Streamic PC Care
 
-Version 2.5.0 · Updated 31 December 2026. PC Care was previously called FlowDeck.
+Version 2.5.1 · Updated 1 January 2027. PC Care was previously called FlowDeck.
 
 ## Get PC Care
 
@@ -159,6 +159,8 @@ No account, ads, analytics, telemetry or crash uploads. We never receive your fi
 **I got a critical alert. What now?** Open PC Care and read the incident. If you did not expect it, turn off Wi-Fi, do not sign in to your bank or email on that PC, and follow the steps. If money or accounts are involved, call your bank and the police.
 
 **I used the free beta. What now?** Your copy keeps working under the terms you accepted with it. It will not get the new features. If you are on the founders list, the founders' price still stands; email us once PC Care is in the Store.
+
+**Who is responsible if something goes wrong?** You use PC Care at your own risk and responsibility: you decide what it changes, so read each preview and keep a backup. As far as the law allows, the developer, The Streamic and its team are not responsible for damage, loss or misuse. Your statutory rights as a consumer stay the same. Full terms: the Licence Agreement, sections 11 to 13.
 
 **How do refunds work?** Microsoft takes payment and handles Store refunds. Your legal rights as a consumer also apply.
 
