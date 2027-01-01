@@ -1,5 +1,5 @@
 The Streamic PC Care: Feature Guide
-Version 2.5.1 · 1 January 2027 · previously FlowDeck
+Version 2.5.2 · 1 January 2027 · previously FlowDeck
 
 One paid Microsoft Store app with every feature and a 7-day free trial.
 

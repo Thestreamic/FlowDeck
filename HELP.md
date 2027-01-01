@@ -1,6 +1,6 @@
 # Help: The Streamic PC Care
 
-Version 2.5.1 · Updated 1 January 2027. PC Care was previously called FlowDeck.
+Version 2.5.2 · Updated 1 January 2027. PC Care was previously called FlowDeck.
 
 ## Get PC Care
 
@@ -15,7 +15,7 @@ It needs 64-bit Windows 10 (version 2004 or later) or Windows 11. It runs as a n
 - **Check**: the security check, Windows services and live health readings. Read-only.
 - **What went wrong**: crashes, blue screens, drive warnings and failures that Windows recorded, grouped and explained. Read-only.
 - **Updates**: newer versions of your installed apps. Choose, preview, then update.
-- **Space**: **Find unwanted files** clears temporary files and caches. Below it, your own folders ranked by size.
+- **Space**: **Find unwanted files** clears temporary files and caches. Below it, your own folders ranked by size; they show at once and the sizes fill in.
 - **To review**: your own files that you chose to remove, waiting for your decision.
 - **Protect**: make a System Restore point, save or reopen a workspace, see History with undo, and **Clear history**.
 - **My PC**: model, hardware, drives, battery and installed apps, a PDF report, and your other PCs.
@@ -29,7 +29,7 @@ When you remove files, PC Care refuses Windows, Program Files, ProgramData, app 
 
 ## Cleaning up
 
-**Temporary files and caches** go to the Recycle Bin after a preview: temporary files and error reports older than 3 days, old graphics cache, and browser caches. Close your browser first to include its cache. Logins, history and bookmarks are not touched. You get the space back when you empty the Recycle Bin.
+**Temporary files and caches** go to the Recycle Bin after a preview: temporary files and error reports older than 3 days, old graphics cache, and browser caches. Close your browser first to include its cache. Logins, history and bookmarks are not touched. They arrive there together in one folder, **PC Care clean-up** with the date, with a list of where each file came from. You see the progress and can press **Stop**. You get the space back when you empty the Recycle Bin.
 
 **Old Windows Update files** can only be removed by Windows. Space has a button that opens Windows' own clean-up, which deletes them permanently.
 
@@ -39,7 +39,7 @@ When you remove files, PC Care refuses Windows, Program Files, ProgramData, app 
 
 - **Moved to the review folder**: To review > **Put back**, or Protect > History > Undo. If a new file has the old name, both are kept.
 
-- **Moved to the Recycle Bin**: Protect > History > Undo opens the Recycle Bin. Select the items and choose **Restore**.
+- **Moved to the Recycle Bin**: Protect > History > Undo opens the Recycle Bin. Select the items and choose **Restore**. Caches come back as the one clean-up folder, in your Temp folder; you normally never need them.
 - **Restore point**: Undo opens Windows System Restore. A restore point covers Windows settings, drivers and programs, **not your personal files**.
 - **App updates cannot be undone from PC Care.** Save your work first.
 
